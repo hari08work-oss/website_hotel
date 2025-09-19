@@ -1,0 +1,58 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.NGUOIDUNG
+@{
+    ViewBag.Title = "ThongTinCaNhanAdmin";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+<h2 class="mb-4">Thông tin cá nhân</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["SuccessMessage"]
+    </div>
+}
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        Thông tin cá nhân
+    </div>
+    <div class="card-body">
+        <table class="table">
+            <tr>
+                <th>Họ và tên</th>
+                <td>@Model.HOTEN</td>
+            </tr>
+            <tr>
+                <th>Email</th>
+                <td>@Model.EMAIL</td>
+            </tr>
+            <tr>
+                <th>Số điện thoại</th>
+                <td>@Model.PHONE</td>
+            </tr>
+            <tr>
+                <th>Địa chỉ</th>
+                <td>@Model.DIACHI</td>
+            </tr>
+            <tr>
+                <th>Ngày sinh</th>
+                <td>
+                    @if (Model.BIRTHDAY.HasValue)
+                    {
+                        @Model.BIRTHDAY.Value.ToString("dd/MM/yyyy")
+                    }
+                    else
+                    {
+                        <span>Chưa cập nhật</span>
+                    }
+                </td>
+            </tr>
+        </table>
+
+        <div class="d-grid gap-2 mt-3">
+            <a href="@Url.Action("CapNhatThongTinAdmin", "HomeAdmin", new { area = "Admin" })" class="btn btn-primary btn-lg">
+                Cập nhật thông tin
+            </a>
+        </div>
+    </div>
+</div>

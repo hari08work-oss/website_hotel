@@ -1,0 +1,120 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.RoomDetailsViewModel
+
+@{
+    ViewBag.Title = "Rooms Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="container my-5">
+    <!-- Room Info Section -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-body">
+            <h1 class="card-title hotel-name">@Model.ROOM_TYPE</h1>
+            <p class="card-text description">@Model.MIEUTA</p>
+            <div class="price-tag">
+                <h3 class="text-primary">Giá: <span class="badge bg-primary">@Model.GIA VND</span></h3>
+            </div>
+            <p><strong>Số người tối đa:</strong> @Model.SOLUONGNGUOI</p>
+            <p><strong>Trạng thái:</strong> @Model.TRANGTHAI</p>
+        </div>
+    </div>
+
+    <!-- Room Image Gallery Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0"><i class="fas fa-images me-2"></i>Hình ảnh phòng</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        @*@if (Model.RoomImageLinks != null && Model.RoomImageLinks.Any())
+                            {*@
+                        @foreach (var image in Model.RoomImageLinks)
+                        {
+                            <div class="col-md-4 col-sm-6">
+                                <div class="image-card">
+                                    <img src="@Url.Content(image)" class="img-fluid rounded" alt="Room Image">
+                                </div>
+                            </div>
+                        }
+                        @*}
+                            else
+                            {
+                                <p>Không có hình ảnh phòng.</p>
+                            }*@
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="d-flex justify-content-between">
+        <a href="@Url.Action("Details", "Hotels", new { id = Model.ID_HOTEL })" class="btn btn-outline-secondary btn-lg">
+            <i class="fas fa-arrow-left me-2"></i>Quay lại
+        </a>
+        <a href="javascript:void(0);" class="btn btn-primary btn-lg" onclick="redirectToBookingPage()">
+            <i class="fas fa-calendar-check me-2"></i>Đặt Phòng
+        </a>
+    </div>
+</div>
+
+<script>
+     function redirectToBookingPage() {
+        var idHotel = '@Model.ID_HOTEL';
+        var idRoom = '@Model.ID_ROOMS';
+        var checkInDate = '@Model.CheckInDate';
+        var checkOutDate = '@Model.CheckOutDate';
+
+        // Kiểm tra nếu ngày nhận phòng hoặc ngày trả phòng chưa có
+        if (!checkInDate || !checkOutDate) {
+            // Nếu thiếu thông tin ngày nhận hoặc trả, thêm tham số vào URL để yêu cầu người dùng nhập đầy đủ
+            var missingInfoUrl = '/Hotels/BookingInput?idHotel=' + idHotel +
+                                 '&idRoom=' + idRoom +
+                                 '&checkInDate=' + encodeURIComponent(checkInDate) +
+                                 '&checkOutDate=' + encodeURIComponent(checkOutDate) +
+                                 '&missingInfo=true';  // Thêm tham số missingInfo=true
+
+            window.location.href = missingInfoUrl;
+        } else {
+            // Nếu có đủ thông tin ngày nhận và trả, chuyển hướng đến trang Booking
+            var url = '/Hotels/Booking?idHotel=' + idHotel +
+                      '&idRoom=' + idRoom +
+                      '&checkInDate=' + encodeURIComponent(checkInDate) +
+                      '&checkOutDate=' + encodeURIComponent(checkOutDate);
+
+            window.location.href = url;
+        }
+    }
+</script>
+
+<style>
+    .hotel-name {
+        color: #2c3e50;
+        font-weight: 700;
+    }
+
+    .description {
+        font-size: 1.1rem;
+        color: #666;
+        line-height: 1.6;
+    }
+
+    .carousel-item img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .carousel-caption {
+        position: absolute;
+        bottom: 10%;
+        left: 10%;
+        right: 10%;
+        background: rgba(0, 0, 0, 0.5);
+        color: white;
+        padding: 10px;
+    }
+</style>

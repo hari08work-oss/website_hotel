@@ -1,0 +1,285 @@
+﻿@model IEnumerable<DA_LTW_DATPHONGKHACHSAN.Models.ROOM>
+@{
+    ViewBag.Title = "TimKiem";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section styles {
+    <link rel="stylesheet" href="~/Content/css/cssheader.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <style>
+/* Background image section */
+    .background-image {
+        background-image: url('@Url.Content("~/Content/img/TPHCM.jpg")');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        position: relative;
+        transition: background-image 0.3s ease; /* Mượt khi thay đổi hình nền */
+    }
+
+    .background-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.4); /* Đổi độ trong suốt của lớp overlay */
+        transition: background-color 0.3s ease; /* Mượt khi thay đổi độ sáng */
+    }
+
+    /* Search container with rounded corners and box-shadow */
+    .search-container {
+        background-color: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+        padding: 2rem;
+        position: relative;
+        z-index: 2;
+        margin-top: 2rem;
+        transition: box-shadow 0.3s ease, transform 0.3s ease; /* Mượt cho hiệu ứng hover */
+    }
+
+    .search-container:hover {
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15); /* Shadow khi hover */
+        transform: translateY(-5px); /* Đẩy lên khi hover */
+    }
+
+    /* Search title section */
+    .search-title {
+        color: #2c3e50;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        position: relative;
+        z-index: 2;
+        padding-top: 2rem;
+        font-size: 2rem; /* Tăng kích thước font */
+    }
+
+    /* Suggestions container for auto-complete */
+    .suggestions-container {
+        position: absolute;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-height: 200px;
+        overflow-y: auto;
+        z-index: 1000;
+        transition: max-height 0.3s ease; /* Mượt khi thay đổi chiều cao */
+    }
+
+    /* Styling for individual suggestion items */
+    .suggestion-item {
+        padding: 0.75rem 1rem;
+        cursor: pointer;
+        transition: background-color 0.2s ease, color 0.2s ease; /* Mượt khi hover */
+        font-size: 1rem;
+        color: #333; /* Chỉnh màu chữ */
+    }
+
+    .suggestion-item:hover {
+        background-color: #f8f9fa;
+        color: #007bff; /* Đổi màu chữ khi hover */
+    }
+
+    /* Error message styling */
+    .error-message {
+        color: #dc3545;
+        font-size: 0.875rem;
+        margin-top: 0.5rem;
+        text-align: center;
+        font-weight: bold;
+        transition: color 0.3s ease; /* Mượt khi thay đổi màu lỗi */
+    }
+
+    /* Button search styling */
+    .btn-search {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        font-size: 1.2rem;
+        border-radius: 5px;
+        width: 100%;
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn-search:hover {
+        background-color: #0056b3;
+        transform: translateY(-3px); /* Đẩy lên khi hover */
+    }
+
+    /* Input and text fields styling */
+    input[type="text"], input[type="date"], input[type="number"], select {
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        padding: 0.75rem;
+        font-size: 1rem;
+        width: 100%;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input[type="text"]:focus, input[type="date"]:focus, input[type="number"]:focus, select:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+    }
+
+    /* Hover effect for buttons */
+    button:hover {
+        background-color: #0056b3;
+        transform: translateY(-3px);
+    }
+
+    /* For mobile responsiveness */
+    @@media (max-width: 768px) {
+        .search-container {
+            margin-top: 1rem;
+            padding: 1.5rem;
+        }
+
+        .search-title {
+            font-size: 1.8rem;
+        }
+
+        .btn-search {
+            font-size: 1.1rem;
+        }
+
+        .suggestion-item {
+            font-size: 0.9rem;
+        }
+    }
+</style>
+}
+
+<div class="background-image">
+    <div class="background-overlay"></div>
+    <div class="container">
+        <h2 class="search-title text-white">Tìm Kiếm Khách Sạn</h2>
+
+        <div class="search-container">
+            <div class="search-group">
+                <label class="font-weight-bold">
+                    <i class="fas fa-map-marker-alt mr-2"></i>Địa điểm
+                </label>
+                <input type="text" id="locationInput" class="form-control"
+                       placeholder="Nhập địa điểm bạn muốn đến" autocomplete="off"
+                       onkeyup="showSuggestions(this.value)" />
+                <input type="hidden" id="cityIdInput" name="cityId">
+                <div id="suggestions" class="suggestions-container"></div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="search-group">
+                        <label class="font-weight-bold">
+                            <i class="far fa-calendar-alt mr-2"></i>Ngày nhận phòng
+                        </label>
+                        <input type="date" id="checkInDate" class="form-control">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="search-group">
+                        <label class="font-weight-bold">
+                            <i class="far fa-calendar-alt mr-2"></i>Ngày trả phòng
+                        </label>
+                        <input type="date" id="checkOutDate" class="form-control">
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-group">
+                <label class="font-weight-bold">
+                    <i class="fas fa-users mr-2"></i>Số lượng khách
+                </label>
+                <input type="number" id="guestCount" class="form-control"
+                       placeholder="Nhập số lượng khách" min="1">
+            </div>
+
+            <button class="btn-search" onclick="checkReservation()">
+                <i class="fas fa-search mr-2"></i>Tìm Kiếm
+            </button>
+
+            <div id="error-message" class="error-message"></div>
+        </div>
+    </div>
+</div>
+
+@section scripts {
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script>
+        // Hàm kiểm tra dữ liệu trước khi gửi
+        function checkReservation() {
+            const location = document.getElementById('locationInput').value.trim();
+            const checkInDate = document.getElementById('checkInDate').value;
+            const checkOutDate = document.getElementById('checkOutDate').value;
+            const guestCount = document.getElementById('guestCount').value;
+            const cityId = document.getElementById('cityIdInput').value;
+            const errorMessage = document.getElementById('error-message');
+
+            errorMessage.textContent = "";
+
+            // Kiểm tra dữ liệu
+            if (!location || !checkInDate || !checkOutDate || !guestCount || guestCount < 1) {
+                errorMessage.textContent = "Vui lòng nhập đầy đủ thông tin hợp lệ.";
+                return;
+            }
+
+            if (new Date(checkInDate) >= new Date(checkOutDate)) {
+                errorMessage.textContent = 'Ngày trả phòng phải sau ngày nhận phòng.';
+                return;
+            }
+
+            if (!cityId) {
+                alert('Vui lòng chọn thành phố từ danh sách gợi ý.');
+                return;
+            }
+
+            // Tạo URL và chuyển hướng
+            const url = `/Hotels/XuatTimKiem?cityId=${encodeURIComponent(cityId)}&checkInDate=${encodeURIComponent(checkInDate)}&checkOutDate=${encodeURIComponent(checkOutDate)}&guestCount=${encodeURIComponent(guestCount)}`;
+            console.log(`Request URL: ${url}`);
+            window.location.href = url;
+        }
+
+        // Hàm hiển thị gợi ý
+        function showSuggestions(value) {
+            const suggestionsContainer = document.getElementById("suggestions");
+            suggestionsContainer.innerHTML = ""; // Xóa gợi ý cũ
+
+            if (!value) {
+                return; // Không xử lý nếu không có giá trị
+            }
+
+            // Gọi API gợi ý
+            fetch(`/Home/GetCitySuggestions?query=${value}`)
+                .then(response => response.json())
+                .then(data => {
+                    // Nếu không có thành phố phù hợp
+                    if (data.length === 0) {
+                        suggestionsContainer.innerHTML = "<div class='suggestion-item'>Không tìm thấy thành phố phù hợp</div>";
+                        return;
+                    }
+
+                    // Tạo danh sách gợi ý
+                    data.forEach(city => {
+                        const div = document.createElement("div");
+                        div.classList.add("suggestion-item");
+                        div.textContent = city.TENTHANHPHO; // Hiển thị tên thành phố
+                        div.onclick = () => {
+                            document.getElementById("locationInput").value = city.TENTHANHPHO; // Gán tên thành phố vào input
+                            document.getElementById("cityIdInput").value = city.MATHANHPHO;  // Gán mã thành phố vào input ẩn
+                            suggestionsContainer.innerHTML = ""; // Xóa danh sách gợi ý
+                        };
+                        suggestionsContainer.appendChild(div);
+                    });
+                })
+                .catch(error => {
+                    console.error("Error fetching city suggestions:", error);
+                });
+        }
+    </script>
+}

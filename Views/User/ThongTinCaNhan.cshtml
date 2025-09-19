@@ -1,0 +1,56 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.NGUOIDUNG
+
+@{
+    ViewBag.Title = "Thông tin cá nhân";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Cập nhật thông tin cá nhân</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["SuccessMessage"]
+    </div>
+}
+
+@using (Html.BeginForm("ThongTinCaNhan", "User", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-group">
+        <label for="HOTEN">Họ và tên</label>
+        @Html.TextBoxFor(m => m.HOTEN, new { @class = "form-control", placeholder = "Họ và tên", required = "required" })
+        @Html.ValidationMessageFor(m => m.HOTEN, "", new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        <label for="EMAIL">Email</label>
+        @Html.TextBoxFor(m => m.EMAIL, new { @class = "form-control", placeholder = "Email", type = "email", required = "required" })
+        @Html.ValidationMessageFor(m => m.EMAIL, "", new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        <label for="PHONE">Số điện thoại</label>
+        @Html.TextBoxFor(m => m.PHONE, new { @class = "form-control", placeholder = "Số điện thoại", required = "required" })
+        @Html.ValidationMessageFor(m => m.PHONE, "", new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        <label for="DIACHI">Địa chỉ</label>
+        @Html.TextBoxFor(m => m.DIACHI, new { @class = "form-control", placeholder = "Địa chỉ", required = "required" })
+        @Html.ValidationMessageFor(m => m.DIACHI, "", new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        <label for="BIRTHDAY">Ngày sinh</label>
+        @Html.TextBoxFor(m => m.BIRTHDAY, new { @class = "form-control", type = "date" })
+        @Html.ValidationMessageFor(m => m.BIRTHDAY, "", new { @class = "text-danger" })
+    </div>
+
+    <div class="d-grid gap-2">
+        <button type="submit" class="btn btn-primary">
+            Cập nhật thông tin
+        </button>
+    </div>
+}

@@ -1,0 +1,46 @@
+﻿@model IEnumerable<DA_LTW_DATPHONGKHACHSAN.Models.ROOM>
+@{
+    ViewBag.Title = "Quản lý phòng";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Danh sách phòng</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>STT</th>
+            <th>Tên phòng</th>
+            <th>Loại phòng</th>
+            <th>Giá</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (!Model.Any())
+        {
+            <tr>
+                <td colspan="6" class="text-center">Không có phòng nào trong hệ thống.</td>
+            </tr>
+        }
+        else
+        {
+            var index = 0;
+            foreach (var room in Model)
+            {
+                <tr>
+                    <td>@(++index)</td>
+                    <td>@room.ID_ROOMS</td>
+                    <td>@room.ID_LOAIPHONG</td>
+                    <td>@room.GIA</td>
+                    <td>@room.TRANGTHAI</td>
+                    <td>
+                        <a href="@Url.Action("Edit", "AdminHotel", new { id = room.ID_ROOMS })" class="btn btn-warning btn-sm">Sửa</a>
+                        <a href="@Url.Action("Delete", "AdminHotel", new { id = room.ID_ROOMS })" class="btn btn-danger btn-sm" onclick="return confirm('Bạn có chắc muốn xóa không?')">Xóa</a>
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

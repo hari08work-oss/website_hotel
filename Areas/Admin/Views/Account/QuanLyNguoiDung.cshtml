@@ -1,0 +1,46 @@
+﻿@model IEnumerable<DA_LTW_DATPHONGKHACHSAN.Models.NGUOIDUNG>
+@{
+    ViewBag.Title = "Quản lý người dùng";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+<h2>Quản lý người dùng</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["SuccessMessage"]
+    </div>
+}
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>STT</th>
+            <th>Họ và tên</th>
+            <th>Email</th>
+            <th>Số điện thoại</th>
+            <th>Địa chỉ</th>
+            <th>Ngày sinh</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@(Model.ToList().IndexOf(user) + 1)</td>
+                <td>@user.HOTEN</td>
+                <td>@user.EMAIL</td>
+                <td>@user.PHONE</td>
+                <td>@user.DIACHI</td>
+                <td>@user.BIRTHDAY?.ToString("dd/MM/yyyy")</td>
+                <td>
+                    <!-- Thêm các hành động như Sửa, Xóa, Xem chi tiết -->
+                    <a href="@Url.Action("Edit", "Account", new { id = user.ID_NGDUNG })" class="btn btn-warning btn-sm">Sửa</a>
+                    <a href="@Url.Action("Delete", "Account", new { id = user.ID_NGDUNG })" class="btn btn-danger btn-sm" onclick="return confirm('Bạn có chắc muốn xóa không?')">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+

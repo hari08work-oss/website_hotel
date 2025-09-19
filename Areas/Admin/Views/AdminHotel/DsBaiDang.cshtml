@@ -1,0 +1,62 @@
+﻿@model IEnumerable<DA_LTW_DATPHONGKHACHSAN.Models.BaiDangViewModel>
+
+@{
+    ViewBag.Title = "Danh sách bài đăng";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Danh sách bài đăng</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Mã Bài Đăng</th>
+            <th>Tên Khách Sạn</th>
+            <th>Loại Phòng</th>
+            <th>Mô Tả</th>
+            <th>ID Phòng</th>
+            <th>Hành Động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.BaiDang.ID_BAIDANG</td>
+                <td>@item.Hotel.NAME_HOTEL</td>
+                <td>
+                    @if (item.Rooms != null && item.Rooms.Any())
+                    {
+                        foreach (var room in item.Rooms)
+                        {
+                            <span>@room.ROOM_TYPE</span><br />
+                        }
+                    }
+                    else
+                    {
+                        <span>Chưa có thông tin loại phòng</span>
+                    }
+                </td>
+                <td>@item.BaiDang.MOTA</td>
+                <td>
+                    @if (item.Rooms != null && item.Rooms.Any())
+                    {
+                        foreach (var room in item.Rooms)
+                        {
+                            <span>@room.ID_ROOMS</span><br />
+                        }
+                    }
+                    else
+                    {
+                        <span class="text-warning">Phòng chưa được liên kết</span>
+                    }
+                </td>
+                <td>
+                    <a href="@Url.Action("EditBaiDang", "AdminHotel", new { idBaiDang = item.BaiDang.ID_BAIDANG })" class="btn btn-warning btn-sm">
+                        <i class="fas fa-edit"></i> Sửa
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

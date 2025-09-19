@@ -1,0 +1,50 @@
+﻿@model IEnumerable<DA_LTW_DATPHONGKHACHSAN.Models.BOOKING>
+@{
+    ViewBag.Title = "Quản lý đặt phòng";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Danh sách đặt phòng</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>STT</th>
+            <th>Mã đặt phòng</th>
+            <th>Mã người dùng</th>
+            <th>Mã phòng</th>
+            <th>Ngày nhận phòng</th>
+            <th>Ngày trả phòng</th>
+            <th>Trạng thái</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (!Model.Any())
+        {
+            <tr>
+                <td colspan="8" class="text-center">Không có đơn đặt phòng nào.</td>
+            </tr>
+        }
+        else
+        {
+            var index = 0;
+            foreach (var booking in Model)
+            {
+                <tr>
+                    <td>@(++index)</td>
+                    <td>@booking.ID_BOOKING</td>
+                    <td>@booking.ID_NGDUNG</td>
+                    <td>@booking.ID_ROOMS</td>
+                    <td>@(booking.CHECK_IN_DATE.HasValue ? booking.CHECK_IN_DATE.Value.ToString("dd/MM/yyyy") : "Không xác định")</td>
+                    <td>@(booking.CHECK_OUT_DATE.HasValue ? booking.CHECK_OUT_DATE.Value.ToString("dd/MM/yyyy") : "Không xác định")</td>
+                    <td>@booking.TRANGTHAI</td>
+                    <td>
+                        <a href="@Url.Action("Details", "AdminHotel", new { id = booking.ID_BOOKING })" class="btn btn-info btn-sm">Chi tiết</a>
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>
+

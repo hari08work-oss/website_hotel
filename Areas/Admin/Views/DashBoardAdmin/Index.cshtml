@@ -1,0 +1,71 @@
+﻿
+@{
+    ViewBag.Title = "Dashboard Admin";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Dashboard</h2>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-primary text-white">Tổng số khách sạn</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalHotels</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-success text-white">Tổng số phòng</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalRooms</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-info text-white">Tổng số đặt phòng</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalBookings</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-warning text-white">Tổng số người dùng</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalUsers</h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h3>Đặt phòng gần đây</h3>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Mã Đặt Phòng</th>
+            <th>Mã Người Dùng</th>
+            <th>Mã Phòng</th>
+            <th>Ngày Nhận Phòng</th>
+            <th>Ngày Trả Phòng</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var booking in ViewBag.RecentBookings)
+        {
+            <tr>
+                <td>@booking.ID_BOOKING</td>
+                <td>@booking.ID_NGDUNG</td>
+                <td>@booking.ID_ROOMS</td>
+                <td>@booking.CHECK_IN_DATE.ToString("dd/MM/yyyy")</td>
+                <td>@booking.CHECK_OUT_DATE.ToString("dd/MM/yyyy")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+

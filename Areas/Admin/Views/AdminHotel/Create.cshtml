@@ -1,0 +1,138 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.BaiDangViewModel
+
+@{
+    ViewBag.Title = "Đăng bài";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Tạo bài đăng mới</h2>
+
+@using (Html.BeginForm("Create", "AdminHotel", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+
+    <!-- Thông tin Khách Sạn -->
+    <div>
+        <h3>Thông tin Khách Sạn</h3>
+        <div class="form-group">
+            @Html.LabelFor(m => m.Hotel.NAME_HOTEL, "Tên khách sạn")
+            @Html.TextBoxFor(m => m.Hotel.NAME_HOTEL, new { @class = "form-control", required = "required" })
+        </div>
+        <div class="form-group">
+            @Html.LabelFor(m => m.Hotel.ADDRESS, "Địa chỉ")
+            @Html.TextBoxFor(m => m.Hotel.ADDRESS, new { @class = "form-control", required = "required" })
+        </div>
+        <div class="form-group">
+            @Html.Label("Hình ảnh khách sạn")
+            <input type="file" name="HotelImageFile" class="form-control" required />
+        </div>
+        <div class="form-group">
+            @Html.LabelFor(m => m.Hotel.CONTACT, "Thông tin liên hệ")
+            @Html.TextBoxFor(m => m.Hotel.CONTACT, new { @class = "form-control", required = "required" })
+        </div>
+        <div class="form-group">
+            @Html.LabelFor(m => m.Hotel.XEPHANG, "Xếp hạng (0-5)")
+            @Html.TextBoxFor(m => m.Hotel.XEPHANG, new { @class = "form-control", type = "number", min = "0", max = "5", required = "required" })
+        </div>
+    </div>
+
+    <hr />
+
+    <!-- Thông tin bài đăng -->
+    <div>
+        <h3>Thông tin bài đăng</h3>
+        <div class="form-group">
+            @Html.LabelFor(m => m.BaiDang.MOTA, "Mô tả bài đăng")
+            @Html.TextAreaFor(m => m.BaiDang.MOTA, new { @class = "form-control", rows = 4, required = "required" })
+        </div>
+        <div class="form-group">
+            @Html.Label("Thành phố")
+            @{
+                var thanhPhos = ViewBag.ThanhPhos as List<DA_LTW_DATPHONGKHACHSAN.Models.THANHPHO>;
+            }
+            @if (thanhPhos != null && thanhPhos.Count > 0)
+            {
+                @Html.DropDownList("MATHANHPHO", new SelectList(thanhPhos, "MATHANHPHO", "TENTHANHPHO"), "Chọn thành phố", new { @class = "form-control", required = "required" })
+            }
+            else
+            {
+                <p class="text-danger">Không có thành phố nào trong cơ sở dữ liệu!</p>
+            }
+        </div>
+    </div>
+
+    <hr />
+
+    <!-- Thêm phòng -->
+    <div>
+        <h3>Thông tin Phòng</h3>
+        <div id="roomDetailsContainer"></div>
+        <button type="button" id="addRoom" class="btn btn-secondary">Thêm Phòng</button>
+    </div>
+
+    <hr />
+
+    <button type="submit" class="btn btn-primary">Lưu bài đăng</button>
+}
+
+<script>
+    document.getElementById('addRoom').addEventListener('click', function () {
+        const container = document.getElementById('roomDetailsContainer');
+        const index = container.children.length;
+        const roomDiv = document.createElement('div');
+        roomDiv.classList.add('border', 'p-3', 'mb-3');
+
+        roomDiv.innerHTML = `
+            <h4>Thông tin phòng ${index + 1}</h4>
+
+            <!-- Loại phòng dropdown -->
+            <div class="form-group">
+                <label for="Rooms_${index}__ID_LOAIPHONG">Loại phòng:</label>
+                <select name="Rooms[${index}].ID_LOAIPHONG" class="form-control" required>
+                    <option value="">-- Chọn loại phòng --</option>
+                    @foreach (var loaiPhong in ViewBag.LoaiPhong)
+                    {
+                        <option value="@loaiPhong.ID_LOAIPHONG">@loaiPhong.TEN_LOAIPHONG</option>
+                    }
+                </select>
+            </div>
+
+            <!-- Dịch vụ dropdown -->
+            <div class="form-group">
+                <label for="Rooms_${index}__ID_DICHVU">Dịch vụ:</label>
+                <select name="Rooms[${index}].ID_DICHVU" class="form-control" required>
+                    <option value="">-- Chọn dịch vụ --</option>
+                    @foreach (var dichVu in ViewBag.DichVu)
+                    {
+                        <option value="@dichVu.ID_DICHVU">@dichVu.TENDICHVU</option>
+                    }
+                </select>
+            </div>
+
+            <!-- Giá phòng -->
+            <div class="form-group">
+                <label for="Rooms_${index}__GIA">Giá phòng:</label>
+                <input type="number" name="Rooms[${index}].GIA" class="form-control" required />
+            </div>
+
+            <!-- Số lượng người -->
+            <div class="form-group">
+                <label for="Rooms_${index}__SOLUONGNGUOI">Số lượng người:</label>
+                <input type="number" name="Rooms[${index}].SOLUONGNGUOI" class="form-control" required />
+            </div>
+
+            <!-- Mô tả -->
+            <div class="form-group">
+                <label for="Rooms_${index}__MIEUTA">Mô tả:</label>
+                <textarea name="Rooms[${index}].MIEUTA" class="form-control" rows="3" required></textarea>
+            </div>
+
+            <!-- Hình ảnh phòng -->
+            <div class="form-group">
+                <label for="Rooms_${index}__RoomImageFile">Hình ảnh phòng:</label>
+                <input type="file" name="Rooms[${index}].RoomImageFile" class="form-control" />
+            </div>
+        `;
+        container.appendChild(roomDiv);
+    });
+</script>

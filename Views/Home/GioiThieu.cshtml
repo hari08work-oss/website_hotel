@@ -1,0 +1,99 @@
+﻿
+@{
+    ViewBag.Title = "GioiThieu";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@section styles {
+    @*/* Các đoạn CSS tùy chỉnh cho Trang Chủ */*@
+    <link rel="stylesheet" href="~/Content/css/cssheader.css" />
+}
+<style>
+        .background-image {
+            background-image: url('@Url.Content("~/Content/img/TPHCM.jpg")');
+            background-size: cover; /*Hình ảnh sẽ bao phủ toàn bộ */
+           /* background-position: center; */
+            color: white; /*Màu chữ */
+            padding: 50px; /* Khoảng cách bên trong */
+            font-size: 21px; /*Kích thước chữ */
+            min-height: 100vh; /*  Đảm bảo chiều cao tối thiểu cho toàn bộ trang */
+            position: relative; /* Để tạo không gian cho banner */
+            background-repeat: no-repeat;
+        }
+            .background-image::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0, 0, 0, 0.5);
+            }
+
+        .flex-container
+        {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 50px;
+        }
+
+    .text-content {
+        position: relative;
+        font-size: 1.1rem;
+    }
+
+        .image-content img {
+            max-width: 100%; /* Đảm bảo hình ảnh không vượt quá chiều rộng */
+            height: auto; /* Giữ tỉ lệ hình ảnh */
+        }
+        .content{
+            width: 900px;
+            margin: 0 auto;
+        }
+        .search-title {
+            font-size: 24px;
+            margin-bottom: 10px;
+            text-align: center;
+            position: relative;
+        }
+
+            .search-title::after {
+                content: '';
+                display: block;
+                height: 4px;
+                background-color: #007bff;
+                width: 50px;
+                margin: 5px auto;
+            }
+    p {
+        color: rgb(206 199 199);
+    }
+    li {
+        color: rgb(206 199 199);
+    }
+</style>
+<div class="background-image">
+    <div class="banner"></div>
+    <div class="content">
+        <div class="flex-container">
+            <div class="text-content">
+                <h2 class="search-title">Giới thiệu</h2>
+                <p>Đặt phòng khách sạn - Điểm đến lý tưởng cho kỳ nghỉ trọn vẹn của bạn!</p>
+                <p>Đặt phòng khách sạn là thương hiệu khách sạn hàng đầu, mang đến trải nghiệm nghỉ dưỡng cao cấp, chuyên nghiệp và đáng tin cậy với 10 năm kinh nghiệm trong lĩnh vực dịch vụ lưu trú, trải nghiệm phong phú.</p>
+                <p>Chúng tôi đặt khách hàng làm trọng tâm trong mọi hoạt động. Mỗi trải nghiệm tại đây đều được chăm chút tỉ mỉ, mang lại sự thoải mái và hài lòng cao nhất. Đội ngũ nhân viên chuyên nghiệp của chúng tôi luôn thân thiện, nhiệt tình và sẵn sàng hỗ trợ khách hàng 24/7. Chúng tôi cam kết:</p>
+                <ul>
+                    <li>Phòng nghỉ sang trọng và hiện đại.</li>
+                    <li>Dịch vụ chung và cá nhân hóa.</li>
+                    <li>Thông tin minh bạch và giá cả hợp lý.</li>
+                </ul>
+                <p>Không dừng lại ở nơi cung cấp việc làm mà còn mang đến các chuyến du lịch và hoạt động giải trí đa dạng tại địa điểm du lịch nổi tiếng cùng nhiều đặc sản vùng miền.</p>
+                <p>Chuyên nghiệp và tận tâm, đội ngũ nhân viên đóng vai trò quan trọng trong việc đáp ứng nhu cầu đa dạng của khách hàng, từ du khách nghỉ dưỡng đến khách công tác. Mục tiêu của dịch vụ khách sạn là mang lại sự thoải mái, an toàn và hài lòng.</p>
+            </div>
+            @*<div class="image-content">
+                    <img src="https://trendy.w2.exdomain.net/image/cache/catalog/mien-bac/du-lich-ha-noi/jed1367636408-480x320.jpg" alt="Mô tả hình ảnh" />
+                </div>*@
+        </div>
+    </div>
+</div>
+
+

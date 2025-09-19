@@ -1,0 +1,99 @@
+﻿
+@using Newtonsoft.Json
+@{
+    ViewBag.Title = "Thống kê";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Thống kê tổng quan</h2>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-primary text-white">Tổng số khách sạn</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalHotels</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-success text-white">Tổng số phòng</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalRooms</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-info text-white">Tổng số người dùng</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalUsers</h5>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card">
+            <div class="card-header bg-warning text-white">Tổng số đặt phòng</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalBookings</h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h3>Tổng doanh thu thu được</h3>
+<div class="card">
+    <div class="card-header bg-success text-white">Tổng doanh thu</div>
+    <div class="card-body">
+        <h5 class="card-title">@(@ViewBag.TotalRevenue?.ToString("C0") ?? "0")</h5>
+    </div>
+</div>
+<h3>Số lượng đặt phòng theo tháng</h3>
+<canvas id="bookingChart" width="400" height="200"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    var ctx = document.getElementById('bookingChart').getContext('2d');
+
+    // Truyền dữ liệu từ ViewBag vào JavaScript mà không cần sử dụng Select trong view
+    var months = @Html.Raw(JsonConvert.SerializeObject(ViewBag.Months));
+    var totalBookings = @Html.Raw(JsonConvert.SerializeObject(ViewBag.TotalBookingsList));
+    var totalRevenue = @Html.Raw(JsonConvert.SerializeObject(ViewBag.TotalRevenueList));
+
+    var bookingChart = new Chart(ctx, {
+        type: 'line', // Biểu đồ đường
+        data: {
+            labels: months,  // Tháng
+            datasets: [{
+                label: 'Số lượng đặt phòng',
+                data: totalBookings,  // Số lượng đặt phòng theo tháng
+                borderColor: 'rgb(75, 192, 192)',
+                fill: false
+            }, {
+                label: 'Doanh thu',
+                data: totalRevenue,  // Doanh thu theo tháng
+                borderColor: 'rgb(255, 159, 64)',
+                fill: false,
+                yAxisID: 'y-axis-1'
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true
+                },
+                'y-axis-1': {
+                    type: 'linear',
+                    position: 'right',
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+</script>

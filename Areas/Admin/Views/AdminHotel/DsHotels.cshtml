@@ -1,0 +1,37 @@
+﻿@model IEnumerable<DA_LTW_DATPHONGKHACHSAN.Models.Hotel>
+
+@{
+    ViewBag.Title = "Danh sách khách sạn";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Danh sách khách sạn</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>STT</th>
+            <th>Tên khách sạn</th>
+            <th>Địa chỉ</th>
+            <th>Thành phố</th>
+            <th>Mô tả</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var hotel in Model)
+        {
+            <tr>
+                <td>@(Model.ToList().IndexOf(hotel) + 1)</td>
+                <td>@hotel.NAME_HOTEL</td>
+                <td>@hotel.ADDRESS</td>
+                <td>@hotel.TENTHANHPHO</td> <!-- Hiển thị tên thành phố -->
+                <td>@hotel.MOTA</td>
+                <td>
+                    <a href="@Url.Action("Details", "AdminHotel", new { id = hotel.ID_HOTEL })" class="btn btn-info btn-sm">Chi tiết</a>
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

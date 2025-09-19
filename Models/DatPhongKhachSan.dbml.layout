@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 14.5, 22" name="DatPhongKhachSan">
+  <DataContextMoniker Name="/DatPhongKhachSanDataContext" />
+  <nestedChildShapes>
+    <classShape Id="908240ec-31fb-4edb-97d2-aa293b0f6842" absoluteBounds="12.25, 8.625, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/BAIDANG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7a1ed124-d8a3-4691-b0f7-465bb1ee4c29" absoluteBounds="12.265, 9.085, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="98f6cfca-4438-4954-b68b-d648d53c8ec5" absoluteBounds="1.5, 3.5, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/ACCOUNT" />
+      <nestedChildShapes>
+        <elementListCompartment Id="19d85a19-8482-41fd-a157-c71f84799322" absoluteBounds="1.5150000000000001, 3.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" absoluteBounds="3.5, 8.625, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/BOOKING" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4b68036c-7689-4184-8efe-6218b4b60f28" absoluteBounds="3.515, 9.085, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b05087e6-9485-4a79-aa20-e0321801dc9e" absoluteBounds="3.75, 0.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/DICHVU" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b9ae0a89-0e21-47e2-b482-a1f2ed96c163" absoluteBounds="3.765, 1.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="68e253e8-6f9a-42b5-a0f4-2ed7c20e77a7" absoluteBounds="9.25, 11.875, 2, 2.3478011067708344">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/CHITIETHOADON" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3fd0b8d2-ef4a-4961-a722-8245db271d69" absoluteBounds="9.265, 12.335, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fa316ff8-68c2-4490-8b3f-1d36b77ee34d" absoluteBounds="6.25, 6.25, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/DICHVU_BOOKING" />
+      <nestedChildShapes>
+        <elementListCompartment Id="656580b7-2143-4371-997c-1d968cf1f9c2" absoluteBounds="6.265, 6.71, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="56218f07-2395-4389-ab01-d8396a758b5d" absoluteBounds="9.25, 5.875, 2, 2.3478011067708344">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/DONDAT" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9ecbb352-3069-4269-8aec-45bdb5b40252" absoluteBounds="9.265, 6.335, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="32cdff67-34a2-4362-81f1-444e2b9874d5" absoluteBounds="6.5, 20.375, 2, 1.3862939453125023">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/HINHANH_HOTEL" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a3428478-1d29-44e3-b0fb-1a8c9f41ede4" absoluteBounds="6.515, 20.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="17c722ea-0a94-493c-8d32-407dc970a7fe" absoluteBounds="9.25, 9.25, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/HINHANH_PHONG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b818f74b-2360-4db1-8e7f-2af58260949d" absoluteBounds="9.265, 9.71, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4b364d36-33f5-4f9e-a3e1-a2382d7ad2fe" absoluteBounds="6.25, 15.375, 2, 1.9631982421874987">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/HOADON" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1f198e65-97db-4d6c-945c-06b6f6b9410a" absoluteBounds="6.265, 15.835, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3dd7ab7e-cabd-432a-bb89-333334a57e9f" absoluteBounds="0.75, 9.25, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/LOAIPHONG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="14985a58-b0b0-434d-b2eb-b8961ed5a114" absoluteBounds="0.765, 9.71, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="56b81314-5f42-4308-b725-7f296f4110b3" absoluteBounds="3.75, 19.125, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/HOTEL" />
+      <nestedChildShapes>
+        <elementListCompartment Id="40568279-c321-482b-af13-a2ee7528c809" absoluteBounds="3.765, 19.585, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="868d81b2-b7c2-4f50-b929-878c1fe72dfe" absoluteBounds="6.5, 18.5, 2, 1.1939925130208309">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/NOIBAT" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b25a6ea6-1404-4190-824a-2dcccb951c75" absoluteBounds="6.515, 18.96, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="99215092-1ab1-40c9-af80-a0ec2541d156" absoluteBounds="0.75, 6.25, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/NGUOIDUNG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="652e4437-e7d1-4a54-ac10-08cc36a2fc3d" absoluteBounds="0.765, 6.71, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a13cf77a-47e7-4b10-ba39-5e6f5d134bc7" absoluteBounds="6.25, 12.875, 2, 1.7708968098958344">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/PAY" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dfa13b56-e3d7-4f2a-81a5-cf2dc910c714" absoluteBounds="6.265, 13.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="25c62f0d-5c48-4dd3-8c34-bca4f3a6aaf2" absoluteBounds="9.5, 15.875, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/PHANHOI" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b8b8a957-21a4-4a34-85e1-2bcc265f3e09" absoluteBounds="9.515, 16.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d4e1cf33-6982-4367-b07e-5606d371132d" absoluteBounds="6.5, 8.625, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/ROOM" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c2b59627-9a26-4bdd-a645-9bb831ed6fed" absoluteBounds="6.515, 9.085, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a50ab49a-5e96-490a-aa51-ce8d3aaef2c6" absoluteBounds="1, 19.5, 2, 1.1939925130208309">
+      <DataClassMoniker Name="/DatPhongKhachSanDataContext/THANHPHO" />
+      <nestedChildShapes>
+        <elementListCompartment Id="86f8e5b6-d8e3-4868-b486-64a5b99e0f8b" absoluteBounds="1.0150000000000001, 19.96, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.65625 : 2.32859537760417); (5.65625 : 12.34375); (9.25 : 12.34375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/DICHVU/DICHVU_CHITIETHOADON" />
+      <nodes>
+        <classShapeMoniker Id="b05087e6-9485-4a79-aa20-e0321801dc9e" />
+        <classShapeMoniker Id="68e253e8-6f9a-42b5-a0f4-2ed7c20e77a7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.5 : 8.625); (4.5 : 6.94314697265625); (5.57291666666667 : 6.94314697265625 : JumpStart); (5.73958333333333 : 6.94314697265625 : JumpEnd); (6.25 : 6.94314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/BOOKING/BOOKING_DICHVU_BOOKING" />
+      <nodes>
+        <classShapeMoniker Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" />
+        <classShapeMoniker Id="fa316ff8-68c2-4490-8b3f-1d36b77ee34d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.0468725 : 2.32859537760417); (5.0468725 : 6.56532098632812); (5.57291666666667 : 6.56532098632812 : JumpStart); (5.73958333333333 : 6.56532098632812 : JumpEnd); (6.25 : 6.56532098632812)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/DICHVU/DICHVU_DICHVU_BOOKING" />
+      <nodes>
+        <classShapeMoniker Id="b05087e6-9485-4a79-aa20-e0321801dc9e" />
+        <classShapeMoniker Id="fa316ff8-68c2-4490-8b3f-1d36b77ee34d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(3.9687475 : 8.625); (3.9687475 : 7.96079752604167); (4.41666666666667 : 7.96079752604167 : JumpStart); (4.58333333333333 : 7.96079752604167 : JumpEnd); (4.72135541666667 : 7.96079752604167 : JumpStart); (4.88802208333333 : 7.96079752604167 : JumpEnd); (5.57291666666667 : 7.96079752604167 : JumpStart); (5.73958333333333 : 7.96079752604167 : JumpEnd); (8.29166416666667 : 7.96079752604167 : JumpStart); (8.48958333333333 : 7.96079752604167 : JumpEnd); (9.25 : 7.96079752604167)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/BOOKING/BOOKING_DONDAT" />
+      <nodes>
+        <classShapeMoniker Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" />
+        <classShapeMoniker Id="56218f07-2395-4389-ab01-d8396a758b5d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.25 : 15.59375); (9.34375 : 15.59375); (9.34375 : 14.2228011067708)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/HOADON/HOADON_CHITIETHOADON" />
+      <nodes>
+        <classShapeMoniker Id="4b364d36-33f5-4f9e-a3e1-a2382d7ad2fe" />
+        <classShapeMoniker Id="68e253e8-6f9a-42b5-a0f4-2ed7c20e77a7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.5 : 11.3574039713542); (4.5 : 16.3565991210938); (6.25 : 16.3565991210938)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/BOOKING/BOOKING_HOADON" />
+      <nodes>
+        <classShapeMoniker Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" />
+        <classShapeMoniker Id="4b364d36-33f5-4f9e-a3e1-a2382d7ad2fe" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 9.94314697265625); (3.5 : 9.94314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/LOAIPHONG/LOAIPHONG_BOOKING" />
+      <nodes>
+        <classShapeMoniker Id="3dd7ab7e-cabd-432a-bb89-333334a57e9f" />
+        <classShapeMoniker Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 9.56532148632812); (3.25 : 9.56532148632812); (3.25 : 8.47280110677083); (3.88541416666667 : 8.47280110677083 : JumpStart); (4.05208083333333 : 8.47280110677083 : JumpEnd); (4.41666666666667 : 8.47280110677083 : JumpStart); (4.58333333333333 : 8.47280110677083 : JumpEnd); (4.72135541666667 : 8.47280110677083 : JumpStart); (4.88802208333333 : 8.47280110677083 : JumpEnd); (5.57291666666667 : 8.47280110677083 : JumpStart); (5.73958333333333 : 8.47280110677083 : JumpEnd); (8.29166416666667 : 8.47280110677083 : JumpStart); (8.48958333333333 : 8.47280110677083 : JumpEnd); (10.25 : 8.47280110677083); (10.25 : 8.22280110677083)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/LOAIPHONG/LOAIPHONG_DONDAT" />
+      <nodes>
+        <classShapeMoniker Id="3dd7ab7e-cabd-432a-bb89-333334a57e9f" />
+        <classShapeMoniker Id="56218f07-2395-4389-ab01-d8396a758b5d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.75 : 20.0344962565104); (13.25 : 20.0344962565104); (13.25 : 11.3574039713542)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/HOTEL/HOTEL_BAIDANG" />
+      <nodes>
+        <classShapeMoniker Id="56b81314-5f42-4308-b725-7f296f4110b3" />
+        <classShapeMoniker Id="908240ec-31fb-4edb-97d2-aa293b0f6842" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.75 : 20.8277498372396); (6.5 : 20.8277498372396)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/HOTEL/HOTEL_HINHANH_HOTEL" />
+      <nodes>
+        <classShapeMoniker Id="56b81314-5f42-4308-b725-7f296f4110b3" />
+        <classShapeMoniker Id="32cdff67-34a2-4362-81f1-444e2b9874d5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.75 : 19.4094962565104); (6.5 : 19.4094962565104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/HOTEL/HOTEL_NOIBAT" />
+      <nodes>
+        <classShapeMoniker Id="56b81314-5f42-4308-b725-7f296f4110b3" />
+        <classShapeMoniker Id="868d81b2-b7c2-4f50-b929-878c1fe72dfe" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 8.345400390625); (3.88541416666667 : 8.345400390625 : JumpStart); (4.05208083333333 : 8.345400390625 : JumpEnd); (4.41666666666667 : 8.345400390625 : JumpStart); (4.58333333333333 : 8.345400390625 : JumpEnd); (4.72135541666667 : 8.345400390625 : JumpStart); (4.88802208333333 : 8.345400390625 : JumpEnd); (5.57291666666667 : 8.345400390625 : JumpStart); (5.73958333333333 : 8.345400390625 : JumpEnd); (8.29166416666667 : 8.345400390625 : JumpStart); (8.48958333333333 : 8.345400390625 : JumpEnd); (10.1666666666667 : 8.345400390625 : JumpStart); (10.3333333333333 : 8.345400390625 : JumpEnd); (13.25 : 8.345400390625); (13.25 : 8.625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/NGUOIDUNG/NGUOIDUNG_BAIDANG" />
+      <nodes>
+        <classShapeMoniker Id="99215092-1ab1-40c9-af80-a0ec2541d156" />
+        <classShapeMoniker Id="908240ec-31fb-4edb-97d2-aa293b0f6842" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 7.45197224934896); (4.41666666666667 : 7.45197224934896 : JumpStart); (4.58333333333333 : 7.45197224934896 : JumpEnd); (4.80468875 : 7.45197224934896); (4.80468875 : 8.625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/NGUOIDUNG/NGUOIDUNG_BOOKING" />
+      <nodes>
+        <classShapeMoniker Id="99215092-1ab1-40c9-af80-a0ec2541d156" />
+        <classShapeMoniker Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 7.76729573567708); (4.41666666666667 : 7.76729573567708 : JumpStart); (4.58333333333333 : 7.76729573567708 : JumpEnd); (4.72135541666667 : 7.76729573567708 : JumpStart); (4.88802208333333 : 7.76729573567708 : JumpEnd); (5.57291666666667 : 7.76729573567708 : JumpStart); (5.73958333333333 : 7.76729573567708 : JumpEnd); (8.29166416666667 : 7.76729573567708 : JumpStart); (8.48958333333333 : 7.76729573567708 : JumpEnd); (9.25 : 7.76729573567708)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/NGUOIDUNG/NGUOIDUNG_DONDAT" />
+      <nodes>
+        <classShapeMoniker Id="99215092-1ab1-40c9-af80-a0ec2541d156" />
+        <classShapeMoniker Id="56218f07-2395-4389-ab01-d8396a758b5d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.125 : 5.27089680989583); (2.125 : 6.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/ACCOUNT/ACCOUNT_NGUOIDUNG" />
+      <nodes>
+        <classShapeMoniker Id="98f6cfca-4438-4954-b68b-d648d53c8ec5" />
+        <classShapeMoniker Id="99215092-1ab1-40c9-af80-a0ec2541d156" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.0312525 : 11.3574039713542); (5.0312525 : 13.7604484049479); (6.25 : 13.7604484049479)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/BOOKING/BOOKING_PAY" />
+      <nodes>
+        <classShapeMoniker Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" />
+        <classShapeMoniker Id="a13cf77a-47e7-4b10-ba39-5e6f5d134bc7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.125 : 19.125); (5.125 : 17.5232975260417); (9.5 : 17.5232975260417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/HOTEL/HOTEL_PHANHOI" />
+      <nodes>
+        <classShapeMoniker Id="56b81314-5f42-4308-b725-7f296f4110b3" />
+        <classShapeMoniker Id="25c62f0d-5c48-4dd3-8c34-bca4f3a6aaf2" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 8.37545003255208); (3.88541416666667 : 8.37545003255208 : JumpStart); (4.05208083333333 : 8.37545003255208 : JumpEnd); (4.41666666666667 : 8.37545003255208 : JumpStart); (4.58333333333333 : 8.37545003255208 : JumpEnd); (4.72135541666667 : 8.37545003255208 : JumpStart); (4.88802208333333 : 8.37545003255208 : JumpEnd); (5.57291666666667 : 8.37545003255208 : JumpStart); (5.73958333333333 : 8.37545003255208 : JumpEnd); (8.29166416666667 : 8.37545003255208 : JumpStart); (8.48958333333333 : 8.37545003255208 : JumpEnd); (10.1666666666667 : 8.37545003255208 : JumpStart); (10.3333333333333 : 8.37545003255208 : JumpEnd); (11.40625 : 8.37545003255208); (11.40625 : 15.875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/NGUOIDUNG/NGUOIDUNG_PHANHOI" />
+      <nodes>
+        <classShapeMoniker Id="99215092-1ab1-40c9-af80-a0ec2541d156" />
+        <classShapeMoniker Id="25c62f0d-5c48-4dd3-8c34-bca4f3a6aaf2" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 8.90625); (11.3229166666667 : 8.90625 : JumpStart); (11.4895833333333 : 8.90625 : JumpEnd); (12.25 : 8.90625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/ROOM/ROOM_BAIDANG" />
+      <nodes>
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+        <classShapeMoniker Id="908240ec-31fb-4edb-97d2-aa293b0f6842" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(6.5 : 9.99120198567708); (5.73958333333333 : 9.99120198567708 : JumpStart); (5.57291666666667 : 9.99120198567708 : JumpEnd); (5.5 : 9.99120198567708)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/ROOM/ROOM_BOOKING" />
+      <nodes>
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+        <classShapeMoniker Id="c5d575aa-aa9c-4949-b5a8-4591a848448e" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.40625 : 11.3574039713542); (8.40625 : 12.0781225); (9.25 : 12.0781225)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/ROOM/ROOM_CHITIETHOADON" />
+      <nodes>
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+        <classShapeMoniker Id="68e253e8-6f9a-42b5-a0f4-2ed7c20e77a7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.40625 : 8.625); (8.40625 : 6.03125); (9.25 : 6.03125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/ROOM/ROOM_DONDAT" />
+      <nodes>
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+        <classShapeMoniker Id="56218f07-2395-4389-ab01-d8396a758b5d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 10.0392976888021); (9.25 : 10.0392976888021)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/ROOM/ROOM_HINHANH_PHONG" />
+      <nodes>
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+        <classShapeMoniker Id="17c722ea-0a94-493c-8d32-407dc970a7fe" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.75 : 1.53929768880208); (8.3749975 : 1.53929768880208); (8.3749975 : 8.625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/DICHVU/DICHVU_ROOM" />
+      <nodes>
+        <classShapeMoniker Id="b05087e6-9485-4a79-aa20-e0321801dc9e" />
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.1250005 : 19.125); (4.1250005 : 11.6074039713542); (4.41666666666667 : 11.6074039713542 : JumpStart); (4.58333333333333 : 11.6074039713542 : JumpEnd); (4.94791916666667 : 11.6074039713542 : JumpStart); (5.11458583333333 : 11.6074039713542 : JumpEnd); (5.57291666666667 : 11.6074039713542 : JumpStart); (5.73958333333333 : 11.6074039713542 : JumpEnd); (6 : 11.6074039713542); (6 : 10.7055549785156); (6.5 : 10.7055549785156)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/HOTEL/HOTEL_ROOM" />
+      <nodes>
+        <classShapeMoniker Id="56b81314-5f42-4308-b725-7f296f4110b3" />
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 10.6362939453125); (3.125 : 11.0112939453125); (3.125 : 11.7324039713542); (4.04166716666667 : 11.7324039713542 : JumpStart); (4.20833383333333 : 11.7324039713542 : JumpEnd); (4.41666666666667 : 11.7324039713542 : JumpStart); (4.58333333333333 : 11.7324039713542 : JumpEnd); (4.94791916666667 : 11.7324039713542 : JumpStart); (5.11458583333333 : 11.7324039713542 : JumpEnd); (5.57291666666667 : 11.7324039713542 : JumpStart); (5.73958333333333 : 11.7324039713542 : JumpEnd); (6.125 : 11.7324039713542); (6.5 : 11.3574039713542)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/LOAIPHONG/LOAIPHONG_ROOM" />
+      <nodes>
+        <classShapeMoniker Id="3dd7ab7e-cabd-432a-bb89-333334a57e9f" />
+        <classShapeMoniker Id="d4e1cf33-6982-4367-b07e-5606d371132d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(3 : 20.0969962565104); (3.75 : 20.0969962565104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DatPhongKhachSanDataContext/THANHPHO/THANHPHO_HOTEL" />
+      <nodes>
+        <classShapeMoniker Id="a50ab49a-5e96-490a-aa51-ce8d3aaef2c6" />
+        <classShapeMoniker Id="56b81314-5f42-4308-b725-7f296f4110b3" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

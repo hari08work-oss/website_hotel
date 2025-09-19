@@ -1,0 +1,82 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.BookingInputViewModel
+
+@{
+    ViewBag.Title = "Đặt Phòng";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container my-5">
+    <h2 class="mb-4">Đặt phòng cho khách sạn: @Model.NAME_HOTEL</h2>
+
+    <div class="card mb-4 shadow-sm">
+        <div class="card-body">
+            <h3 class="card-title">Thông tin phòng</h3>
+            <p><strong>Giá phòng: </strong>@Model.GIA VND</p>
+            <p><strong>Mô tả: </strong>@Model.MIEUTA</p>
+        </div>
+    </div>
+
+    <!-- Hiển thị thông báo thành công -->
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["SuccessMessage"]
+        </div>
+    }
+
+    <!-- Hiển thị thông báo lỗi -->
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["ErrorMessage"]
+        </div>
+    }
+
+    <form method="post" action="@Url.Action("Booking", "Hotels")">
+        @Html.AntiForgeryToken()
+
+        <!-- Gửi thông tin từ model booking input -->
+        <input type="hidden" name="ID_HOTEL" value="@Model.ID_HOTEL" />
+        <input type="hidden" name="ID_ROOMS" value="@Model.ID_ROOMS" />
+
+        <!-- Ngày nhận phòng -->
+        <div class="mb-3">
+            <label for="checkInDate" class="form-label">Ngày đến</label>
+            <input type="date" id="checkInDate" name="CheckInDate" class="form-control" value="@Model.CheckInDate?.ToString(" yyyy-MM-dd")" required />
+        </div>
+
+        <!-- Ngày trả phòng -->
+        <div class="mb-3">
+            <label for="checkOutDate" class="form-label">Ngày đi</label>
+            <input type="date" id="checkOutDate" name="CheckOutDate" class="form-control" value="@Model.CheckOutDate?.ToString(" yyyy-MM-dd")" required />
+        </div>
+
+        <!-- Thông tin cá nhân -->
+        <div class="mb-3">
+            <label for="hoTen" class="form-label">Họ tên</label>
+            <input type="text" id="hoTen" name="HoTen" class="form-control" value="@Model.HoTen" required />
+        </div>
+
+        <div class="mb-3">
+            <label for="diaChi" class="form-label">Địa chỉ</label>
+            <input type="text" id="diaChi" name="DiaChi" class="form-control" value="@Model.DiaChi" required />
+        </div>
+
+        <div class="mb-3">
+            <label for="birthDay" class="form-label">Ngày sinh</label>
+            <input type="date" id="birthDay" name="BirthDay" class="form-control" value="@Model.BirthDay?.ToString(" yyyy-MM-dd")" required />
+        </div>
+
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="Email" class="form-control" value="@Model.Email" required />
+        </div>
+
+        <div class="mb-3">
+            <label for="phone" class="form-label">Số điện thoại</label>
+            <input type="text" id="phone" name="Phone" class="form-control" value="@Model.Phone" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg">Đặt Phòng</button>
+    </form>
+</div>

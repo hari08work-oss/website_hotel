@@ -1,0 +1,74 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.ACCOUNT
+
+@{
+    ViewBag.Title = "Login";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section styles {
+    <link rel="stylesheet" href="~/Content/css/cssheader.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Custom styles */
+    </style>
+}
+
+<div class="login-container">
+    <div class="login-card">
+        <div class="login-header">
+            <h2 class="login-title">
+                <i class="fas fa-sign-in-alt-plus mr-2"></i>
+                Đăng Nhập
+            </h2>
+        </div>
+
+        <div class="card-body">
+            @if (ViewBag.ErrorMessage != null)
+            {
+                <div class="alert alert-danger">
+                    <i class="fas fa-exclamation-circle me-2"></i>
+                    @ViewBag.ErrorMessage
+                </div>
+            }
+
+            @using (Html.BeginForm("Login", "DangNhap", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+
+                <div class="form-group">
+                    <i class="fas fa-id-card input-icon"></i>
+                    @Html.TextBoxFor(m => m.USERNAME, new { @class = "form-control", placeholder = "Tên đăng nhập", required = "required" })
+                    @Html.ValidationMessageFor(m => m.USERNAME, "", new { @class = "text-danger validation-message" })
+                </div>
+
+                <div class="form-group">
+                    <i class="fas fa-lock input-icon"></i>
+                    @Html.PasswordFor(m => m.PASS, new { @class = "form-control", placeholder = "Mật khẩu", required = "required" })
+                    @Html.ValidationMessageFor(m => m.PASS, "", new { @class = "text-danger validation-message" })
+                </div>
+                <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+                <div class="d-grid mb-4">
+                    <button type="submit" class="btn btn-login text-black">
+                        <i class="fas fa-sign-in-alt mr-2"></i>
+                        Đăng Nhập
+                    </button>
+                </div>
+
+                <div class="text-center">
+                    <p class="mb-0" style="color: #6b7280;">
+                        Chưa có tài khoản?
+                        <a href="@Url.Action("Register", "DangNhap")" class="register-link">
+                            Đăng ký ngay
+                        </a>
+                    </p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section DangNhap {
+    <footer class="footer1">
+        <p class="footer-setion">© 2024 Đặt Phòng Khách Sạn. Tất cả quyền được bảo lưu.</p>
+    </footer>
+}

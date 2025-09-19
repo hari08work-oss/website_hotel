@@ -1,0 +1,44 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.BOOKING
+@{
+    ViewBag.Title = "Chi tiết đặt phòng";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h2>Chi tiết đơn đặt phòng</h2>
+
+<div class="table-responsive">
+    <table class="table table-bordered">
+        <tr>
+            <th>Mã đặt phòng</th>
+            <td>@Model.ID_BOOKING</td>
+        </tr>
+        <tr>
+            <th>Mã người dùng</th>
+            <td>@Model.ID_NGDUNG</td>
+        </tr>
+        <tr>
+            <th>Mã phòng</th>
+            <td>@Model.ID_ROOMS</td>
+        </tr>
+        <tr>
+            <th>Ngày nhận phòng</th>
+            <td>@(Model.CHECK_IN_DATE.HasValue ? Model.CHECK_IN_DATE.Value.ToString("dd/MM/yyyy") : "Không xác định")</td>
+            
+        </tr>
+        <tr>
+            <th>Ngày trả phòng</th>
+            <td>@(Model.CHECK_OUT_DATE.HasValue ? Model.CHECK_OUT_DATE.Value.ToString("dd/MM/yyyy") : "Không xác định")</td>
+        </tr>
+        <tr>
+            <th>Tổng cộng giá</th>
+            <td>@Model.TONGCONGGIA</td>
+        </tr>
+        <tr>
+            <th>Trạng thái</th>
+            <td>@Model.TRANGTHAI</td>
+        </tr>
+    </table>
+</div>
+
+<a href="@Url.Action("QuanLyDatPhong", "AdminHotel")" class="btn btn-secondary">Quay lại</a>
+

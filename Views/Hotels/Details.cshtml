@@ -1,0 +1,161 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.HotelDetailsViewModel
+
+@{
+    ViewBag.Title = "Hotel Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container my-5">
+    <!-- Hotel Info Section -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-body">
+            <h1 class="card-title hotel-name">@Model.Hotel.NAME_HOTEL</h1>
+            <div class="hotel-rating mb-3">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star-half-alt text-warning"></i>
+            </div>
+            <p class="card-text description">@Model.Hotel.MIEUTA</p>
+            <div class="price-tag">
+                <h3 class="text-primary">Giá từ: <span class="badge bg-primary">@Model.Hotel.RoomPrice.ToString() VND</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Gallery Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0"><i class="fas fa-images me-2"></i>Hình ảnh khách sạn</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        @if (Model.Hotel.ImageLinks != null && Model.Hotel.ImageLinks.Any())
+                        {
+                            foreach (var image in Model.Hotel.ImageLinks)
+                            {
+                                <div class="col-md-4 col-sm-6">
+                                    <div class="image-card">
+                                        <img src="@Url.Content(image)" class="img-fluid rounded" alt="Hotel Image">
+                                    </div>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <p>Không có hình ảnh khách sạn.</p>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Room Gallery Section -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-warning text-white">
+            <h3 class="mb-0"><i class="fas fa-door-open me-2"></i>Phòng trong khách sạn</h3>
+        </div>
+        <div class="card-body">
+            <div class="row g-4">
+                @if (Model.Rooms != null && Model.Rooms.Any())
+                {
+                    foreach (var room in Model.Rooms)
+                    {
+
+                        <div class="col-md-4 col-sm-6">
+                            <div class="card h-100 room-card">
+                                <img src="@Url.Content(room.RoomImageLinks.FirstOrDefault() ?? "/Content/Images/no-image.png")" class="card-img-top" alt="@room.ROOM_TYPE">
+                                <div class="card-body">
+                                    <h5 class="card-title">@room.ROOM_TYPE</h5>
+                                    <p class="card-text">@room.MIEUTA</p>
+                                    <p class="card-text">Giá: @room.GIA VND</p>
+                                    <a href="@Url.Action("RoomDetails", "Hotels", new { idHotel = Model.Hotel.ID_HOTEL, idRoom = room.ID_ROOMS })"
+                                       class="btn btn-outline-primary w-100">Xem chi tiết phòng</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    }
+                }
+                else
+                {
+                    <p>Không có phòng nào được liệt kê.</p>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- Related Hotels Section -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0"><i class="fas fa-hotel me-2"></i>Khách sạn cùng thành phố</h3>
+        </div>
+        <div class="card-body">
+            <div class="row g-4">
+                @if (Model.RelatedHotels != null && Model.RelatedHotels.Any())
+                {
+                    foreach (var hotel in Model.RelatedHotels)
+                    {
+                        <div class="col-md-4 col-sm-6">
+                            <div class="card h-100 hotel-card">
+                                <!-- Hiển thị hình ảnh khách sạn -->
+                                <img src="@Url.Content(hotel.ImageLink ?? "~/Content/Images/no-image.png")" class="card-img-top" alt="@hotel.NAME_HOTEL">
+                                <div class="card-body">
+                                    <h5 class="card-title">@hotel.NAME_HOTEL</h5>
+                                    <p class="card-text">Giá từ: @hotel.RoomPrice.ToString() VND</p>
+                                    <a href="@Url.Action("Details", "Hotels", new { id = hotel.ID_HOTEL })"
+                                       class="btn btn-outline-primary w-100">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p>Không có khách sạn nào cùng thành phố được liệt kê.</p>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="d-flex justify-content-between">
+        <a href="@Url.Action("XuatTimKiem", "Hotels")" class="btn btn-outline-secondary btn-lg">
+            <i class="fas fa-arrow-left me-2"></i>Quay lại
+        </a>
+    </div>
+</div>
+
+
+<style>
+    .hotel-name {
+        color: #2c3e50;
+        font-weight: 700;
+    }
+
+    .description {
+        font-size: 1.1rem;
+        color: #666;
+        line-height: 1.6;
+    }
+
+    .carousel-item img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .carousel-caption {
+        position: absolute;
+        bottom: 10%;
+        left: 10%;
+        right: 10%;
+        background: rgba(0, 0, 0, 0.5);
+        color: white;
+        padding: 10px;
+    }
+</style>

@@ -1,0 +1,869 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|d:\\my_project\\nhom9_da_webdatphongkhachsan\\nhom9_da_webdatphongkhachsan\\da_ltw_datphongkhachsan\\filters\\authfilterattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:filters\\authfilterattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\filters\\adminfiltersattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:filters\\adminfiltersattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\hotelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\hotelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\hoteldetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\hoteldetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\home\\trangchu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\home\\trangchu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\controllers\\adminhotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\controllers\\adminhotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\adminhotel\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\adminhotel\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\adminhotel\\dsbaidang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\adminhotel\\dsbaidang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\adminhotel\\dshotels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\adminhotel\\dshotels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\adminhotel\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\adminhotel\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\hotels\\timkiem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\hotels\\timkiem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\hotels\\booking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\hotels\\booking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\hotels\\bookinginput.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\hotels\\bookinginput.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\hotels\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\hotels\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\hotels\\roomdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\hotels\\roomdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\hotels\\xuattimkiem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\hotels\\xuattimkiem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\controllers\\homeadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\controllers\\homeadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\controllers\\dashboardadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\controllers\\dashboardadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\user\\dondat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\user\\dondat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\controllers\\paycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:controllers\\paycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\bookinginputviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\bookinginputviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\baidangviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\baidangviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\datphongkhachsan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\datphongkhachsan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\controllers\\userpfcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\controllers\\userpfcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\datphongkhachsan.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\datphongkhachsan.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\adminhotel\\editbaidang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\adminhotel\\editbaidang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\adminhotel\\quanlyphong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\adminhotel\\quanlyphong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\adminhotel\\quanlydatphong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\adminhotel\\quanlydatphong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\baidangmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\baidangmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\roomdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\roomdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\roomsearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\roomsearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\tophotelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\tophotelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\hinhanhhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\hinhanhhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\models\\hotelsearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:models\\hotelsearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\user\\capnhatthongtin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\user\\capnhatthongtin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\views\\user\\thaydoimatkhau.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:views\\user\\thaydoimatkhau.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\areas\\admin\\views\\dashboardadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0269D3C-7E1F-4D88-B1A5-971DF971401B}|DA_LTW_DATPHONGKHACHSAN.csproj|solutionrelative:areas\\admin\\views\\dashboardadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 191,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthFilterAttribute.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Filters\\AuthFilterAttribute.cs",
+              "RelativeDocumentMoniker": "Filters\\AuthFilterAttribute.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Filters\\AuthFilterAttribute.cs",
+              "RelativeToolTip": "Filters\\AuthFilterAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:17:12.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminFiltersAttribute.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Filters\\AdminFiltersAttribute.cs",
+              "RelativeDocumentMoniker": "Filters\\AdminFiltersAttribute.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Filters\\AdminFiltersAttribute.cs",
+              "RelativeToolTip": "Filters\\AdminFiltersAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:17:11.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotels\\Details.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\Details.cshtml",
+              "RelativeToolTip": "Views\\Hotels\\Details.cshtml",
+              "ViewState": "AgIAAIMAAAAAAAAAAMBdwAAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T01:01:56.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrangChu.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Home\\TrangChu.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\TrangChu.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Home\\TrangChu.cshtml",
+              "RelativeToolTip": "Views\\Home\\TrangChu.cshtml",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAqwMIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-04T17:29:40.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Booking.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\Booking.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotels\\Booking.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\Booking.cshtml",
+              "RelativeToolTip": "Views\\Hotels\\Booking.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T10:21:52.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TimKiem.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\TimKiem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotels\\TimKiem.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\TimKiem.cshtml",
+              "RelativeToolTip": "Views\\Hotels\\TimKiem.cshtml",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAAANAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-04T17:13:21.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminHotel\\Create.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminHotel\\Create.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswEQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-04T17:44:46.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAApwKkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T07:43:13.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookingInput.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\BookingInput.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotels\\BookingInput.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\BookingInput.cshtml",
+              "RelativeToolTip": "Views\\Hotels\\BookingInput.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T10:11:56.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DsBaiDang.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\DsBaiDang.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminHotel\\DsBaiDang.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\DsBaiDang.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminHotel\\DsBaiDang.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-07T01:25:18.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HotelDetailsViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HotelDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\HotelDetailsViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HotelDetailsViewModel.cs",
+              "RelativeToolTip": "Models\\HotelDetailsViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:32:58.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HotelViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HotelViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\HotelViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HotelViewModel.cs",
+              "RelativeToolTip": "Models\\HotelViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T02:00:27.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminHotelController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\AdminHotelController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\AdminHotelController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\AdminHotelController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\AdminHotelController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAA6wGAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:06:45.235Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoomDetails.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\RoomDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotels\\RoomDetails.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\RoomDetails.cshtml",
+              "RelativeToolTip": "Views\\Hotels\\RoomDetails.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAOBvwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T09:40:45.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminHotel\\Details.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminHotel\\Details.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T16:16:28.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DsHotels.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\DsHotels.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminHotel\\DsHotels.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\DsHotels.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminHotel\\DsHotels.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T16:03:13.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "XuatTimKiem.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\XuatTimKiem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Hotels\\XuatTimKiem.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\Hotels\\XuatTimKiem.cshtml",
+              "RelativeToolTip": "Views\\Hotels\\XuatTimKiem.cshtml",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAiwMQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-04T17:13:22.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAwwFgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-04T16:58:02.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DashBoardAdminController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\DashBoardAdminController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashBoardAdminController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\DashBoardAdminController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashBoardAdminController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAADgAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:46:16.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HomeAdminController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeAdminController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwJUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:03:03.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HotelsController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\HotelsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HotelsController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\HotelsController.cs",
+              "RelativeToolTip": "Controllers\\HotelsController.cs",
+              "ViewState": "AgIAAFsBAAAAAAAAAAAYwEgBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:10:10.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RoomViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\RoomViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\RoomViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\RoomViewModel.cs",
+              "RelativeToolTip": "Models\\RoomViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T09:05:07.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "donDat.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\donDat.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\donDat.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\donDat.cshtml",
+              "RelativeToolTip": "Views\\User\\donDat.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T08:18:22.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:14:10.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PayController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\PayController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PayController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\PayController.cs",
+              "RelativeToolTip": "Controllers\\PayController.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:10:10.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookingInputViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\BookingInputViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\BookingInputViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\BookingInputViewModel.cs",
+              "RelativeToolTip": "Models\\BookingInputViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T10:11:32.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BaiDangViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\BaiDangViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\BaiDangViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\BaiDangViewModel.cs",
+              "RelativeToolTip": "Models\\BaiDangViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:46:11.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DangNhapController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\DangNhapController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DangNhapController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\DangNhapController.cs",
+              "RelativeToolTip": "Controllers\\DangNhapController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAHAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T14:13:38.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwDQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:36:11.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DatPhongKhachSan.designer.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\DatPhongKhachSan.designer.cs",
+              "RelativeDocumentMoniker": "Models\\DatPhongKhachSan.designer.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\DatPhongKhachSan.designer.cs",
+              "RelativeToolTip": "Models\\DatPhongKhachSan.designer.cs",
+              "ViewState": "AgIAABsSAAAAAAAAAAAjwFgRAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T15:41:08.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserPFController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\UserPFController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\UserPFController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\UserPFController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\UserPFController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:07:30.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T14:30:57.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Models\\Room.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\Room.cs",
+              "RelativeToolTip": "Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:30:01.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DatPhongKhachSan.dbml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\DatPhongKhachSan.dbml",
+              "RelativeDocumentMoniker": "Models\\DatPhongKhachSan.dbml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\DatPhongKhachSan.dbml",
+              "RelativeToolTip": "Models\\DatPhongKhachSan.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2024-12-06T15:40:50.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-06T12:10:12.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\Hotel.cs",
+              "RelativeDocumentMoniker": "Models\\Hotel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\Hotel.cs",
+              "RelativeToolTip": "Models\\Hotel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:45:51.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EditBaiDang.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\EditBaiDang.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminHotel\\EditBaiDang.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\EditBaiDang.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminHotel\\EditBaiDang.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T16:43:52.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\WebApiConfig.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T05:57:35.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "QuanLyPhong.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\QuanLyPhong.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminHotel\\QuanLyPhong.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\QuanLyPhong.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminHotel\\QuanLyPhong.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAEBlwCYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T16:41:45.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "QuanLyDatPhong.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\QuanLyDatPhong.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\AdminHotel\\QuanLyDatPhong.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\AdminHotel\\QuanLyDatPhong.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\AdminHotel\\QuanLyDatPhong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T15:24:12.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Index.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T14:37:38.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RoomDetailsViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\RoomDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\RoomDetailsViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\RoomDetailsViewModel.cs",
+              "RelativeToolTip": "Models\\RoomDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T09:39:30.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\UserInfo.cs",
+              "RelativeDocumentMoniker": "Models\\UserInfo.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\UserInfo.cs",
+              "RelativeToolTip": "Models\\UserInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T09:24:15.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CapNhatThongTin.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\CapNhatThongTin.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\CapNhatThongTin.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\CapNhatThongTin.cshtml",
+              "RelativeToolTip": "Views\\User\\CapNhatThongTin.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAEBlwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T08:27:27.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "thayDoimatKhau.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\thayDoimatKhau.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\thayDoimatKhau.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Views\\User\\thayDoimatKhau.cshtml",
+              "RelativeToolTip": "Views\\User\\thayDoimatKhau.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-05T07:13:50.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T06:00:17.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BaiDangModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\BaiDangModel.cs",
+              "RelativeDocumentMoniker": "Models\\BaiDangModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\BaiDangModel.cs",
+              "RelativeToolTip": "Models\\BaiDangModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:46:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TopHotelViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\TopHotelViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\TopHotelViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\TopHotelViewModel.cs",
+              "RelativeToolTip": "Models\\TopHotelViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:40:45.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RoomSearchViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\RoomSearchViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\RoomSearchViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\RoomSearchViewModel.cs",
+              "RelativeToolTip": "Models\\RoomSearchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:31:32.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HinhAnhHotel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HinhAnhHotel.cs",
+              "RelativeDocumentMoniker": "Models\\HinhAnhHotel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HinhAnhHotel.cs",
+              "RelativeToolTip": "Models\\HinhAnhHotel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:29:20.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "HotelSearchViewModel.cs",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HotelSearchViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\HotelSearchViewModel.cs",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Models\\HotelSearchViewModel.cs",
+              "RelativeToolTip": "Models\\HotelSearchViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T17:13:03.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\DashBoardAdmin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\DashBoardAdmin\\Index.cshtml",
+              "ToolTip": "D:\\My_project\\Nhom9_DA_WebDatPhongKhachSan\\Nhom9_DA_WebDatPhongKhachSan\\DA_LTW_DATPHONGKHACHSAN\\Areas\\Admin\\Views\\DashBoardAdmin\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\DashBoardAdmin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-04T17:03:02.013Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

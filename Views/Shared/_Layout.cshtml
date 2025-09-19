@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewBag.Title - Đặt Phòng Khách Sạn</title>
+    @RenderSection("buttonDN", required: false)
+    <!-- CSS Dependencies -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+    @RenderSection("styles", required: false)
+
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #6c757d;
+            --background-color: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: var(--background-color);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background-color: var(--primary-color);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+            transition: all 0.3s ease;
+        }
+
+            .navbar-nav .nav-link:hover,
+            .navbar-nav .nav-link.active {
+                color: #f0f0f0 !important;
+                transform: scale(1.05);
+            }
+
+        .user-dropdown .dropdown-menu {
+            right: 0;
+            left: auto;
+        }
+
+        main {
+            flex: 1;
+            padding: 20px 0;
+        }
+
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 30px 0;
+        }
+
+        .footer-social a {
+            color: #ffc107;
+            margin: 0 10px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+            .footer-social a:hover {
+                color: white;
+            }
+
+        @@media (max-width: 768px) {
+            .navbar-nav {
+                text-align: center;
+            }
+
+            .user-dropdown {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="@Url.Action("Index", "Home")">Đặt Phòng Khách Sạn</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Main Navigation -->
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link @((ViewBag.ActivePage == "TrangChu") ? "active" : "")" href="@Url.Action("Index", "Home")">
+                            <i class="fas fa-home me-1"></i>Trang chủ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link @((ViewBag.ActivePage == "TimKiem") ? "active" : "")" href="@Url.Action("TimKiem", "Hotels")">
+                            <i class="fas fa-search me-1"></i>Tìm kiếm
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link @((ViewBag.ActivePage == "LienHe") ? "active" : "")" href="@Url.Action("LienHe", "Home")">
+                            <i class="fas fa-envelope me-1"></i>Liên Hệ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link @((ViewBag.ActivePage == "GioiThieu") ? "active" : "")" href="@Url.Action("GioiThieu", "Home")">
+                            <i class="fas fa-info-circle me-1"></i>Giới thiệu
+                        </a>
+                    </li>
+                    @if (Session["ROLE"] != null && Session["ROLE"].ToString() == "admin")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "HomeAdmin", new { area = "Admin" })">
+                                <i class="fas fa-tools me-1"></i>Quản lý hệ thống
+                            </a>
+                        </li>
+
+                    }
+                </ul>
+
+                <!-- User Dropdown -->
+                <ul class="navbar-nav user-dropdown">
+                    @if (Session["USERNAME"] != null)
+                    {
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-user-circle me-1"></i> @Session["USERNAME"]
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                                <li><a class="dropdown-item" href="@Url.Action("ThongTinCaNhan", "User")"><i class="fas fa-user me-2"></i>Thông tin cá nhân</a></li>
+                                <li><a class="dropdown-item" href="@Url.Action("CapNhatThongTin", "User")"><i class="fas fa-user me-2"></i>Cập nhật thông tin cá nhân</a></li>
+                                <li><a class="dropdown-item" href="@Url.Action("donDat", "User")"><i class="fas fa-user me-2"></i>Đơn đặt phòng</a></li>
+                                <li><a class="dropdown-item" href="@Url.Action("thayDoiMatKhau", "User")"><i class="fas fa-user me-2"></i>Đổi mật khẩu</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="@Url.Action("Logout", "DangNhap")"><i class="fas fa-sign-out-alt me-2"></i>Đăng xuất</a></li>
+                            </ul>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Login", "DangNhap")">
+                                <i class="fas fa-sign-in-alt me-1"></i>Đăng Nhập
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container" style="padding-top: 70px;">
+        @RenderBody()
+       
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Thông tin liên hệ</h4>
+                    <p><i class="fas fa-envelope me-2"></i><a href="mailto:datkachsan@example.com" class="text-warning">datkachsan@example.com</a></p>
+                    <p><i class="fas fa-phone me-2"></i><a href="tel:0123456789" class="text-warning">0123-456-789</a></p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>140 Đường Lê Trọng Tấn, Quận Tân Bình, TP HCM</p>
+                </div>
+                <div class="col-md-6">
+                    <h4>Kết nối với chúng tôi</h4>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    @RenderSection("DangNhap", required: false)
+
+    <!-- JavaScript Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("scripts", required: false)
+</body>
+</html>

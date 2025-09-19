@@ -1,0 +1,48 @@
+﻿@model IEnumerable<DA_LTW_DATPHONGKHACHSAN.Models.DonDatViewModel>
+@{
+    ViewBag.Title = "donDat";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@if (!Model.Any())
+{
+    <p>Bạn chưa có đơn đặt phòng nào.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Mã Đơn Đặt</th>
+                <th>Ngày Nhận Phòng</th>
+                <th>Ngày Trả Phòng</th>
+                <th>Loại Phòng</th>
+                <th>Mã Phòng</th>
+                <th>Mã Khách Sạn</th>
+                <th>Tổng Cộng Giá</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.ID_BOOKING</td>
+                    <td>@(item.CHECK_IN_DATE.HasValue ? item.CHECK_IN_DATE.Value.ToString("dd/MM/yyyy") : "Không xác định")</td>
+                    <td>@(item.CHECK_OUT_DATE.HasValue ? item.CHECK_OUT_DATE.Value.ToString("dd/MM/yyyy") : "Không xác định")</td>
+                    <td>@item.ID_LOAIPHONG</td>
+                    <td>@item.ID_ROOMS</td>
+                    <td>@item.ID_HOTEL</td>
+                    <td>@(item.TONGCONGGIA.HasValue ? item.TONGCONGGIA.Value.ToString("N2") : "Không xác định")</td>
+                    <td>
+                        <form method="post" action="@Url.Action("CancelDonDat", "User")" onsubmit="return confirm('Bạn có chắc chắn muốn hủy đơn đặt phòng này không?');">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="idBooking" value="@item.ID_BOOKING" />
+                            <button type="submit" class="btn btn-danger btn-sm">Hủy</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+

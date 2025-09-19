@@ -1,0 +1,55 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.BaiDangViewModel
+
+@{
+    ViewBag.Title = "EditBaiDang";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+<h2>Sửa Bài Đăng</h2>
+
+@using (Html.BeginForm("Edit", "AdminHotel", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Hotel.NAME_HOTEL, "Tên Khách Sạn")
+        @Html.TextBoxFor(model => model.Hotel.NAME_HOTEL, new { @class = "form-control" })
+        @Html.ValidationMessageFor(model => model.Hotel.NAME_HOTEL)
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Hotel.ADDRESS, "Địa Chỉ")
+        @Html.TextBoxFor(model => model.Hotel.ADDRESS, new { @class = "form-control" })
+        @Html.ValidationMessageFor(model => model.Hotel.ADDRESS)
+    </div>
+
+    <div class="form-group">
+        <label>Hình ảnh khách sạn hiện tại</label>
+        @if (Model.HotelImageLinks != null && Model.HotelImageLinks.Any())
+        {
+            foreach (var img in Model.HotelImageLinks)
+            {
+                <img src="@Url.Content(img)" width="100" />
+            }
+        }
+        else
+        {
+            <p>Chưa có hình ảnh khách sạn.</p>
+        }
+        <label for="HotelImageFile">Chọn hình ảnh khách sạn mới</label>
+        <input type="file" name="HotelImageFile" />
+    </div>
+
+    <div class="form-group">
+        <label>Hình ảnh phòng hiện tại</label>
+        @foreach (var img in Model.RoomImageLinks)
+        {
+            <img src="@Url.Content(img)" width="100" />
+        }
+        <label for="RoomImageFiles">Chọn hình ảnh phòng mới</label>
+        <input type="file" name="RoomImageFiles" multiple />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Cập nhật</button>
+}
+
+

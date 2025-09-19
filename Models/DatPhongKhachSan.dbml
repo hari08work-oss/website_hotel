@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="DATPHONG" Class="DatPhongKhachSanDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Table Name="dbo.BAIDANG" Member="BAIDANGs">
+    <Type Name="BAIDANG">
+      <Column Name="ID_BAIDANG" Type="System.String" DbType="NVarChar(255) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_NGDUNG" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="HINHANHHOTEL" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="ID_ROOMS" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="HINHANHROOM" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="DIACHI" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="MATHANHPHO" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="GIA" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="MOTA" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Association Name="HOTEL_BAIDANG" Member="HOTEL" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="HOTEL" IsForeignKey="true" />
+      <Association Name="NGUOIDUNG_BAIDANG" Member="NGUOIDUNG" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="NGUOIDUNG" IsForeignKey="true" />
+      <Association Name="ROOM_BAIDANG" Member="ROOM" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="ROOM" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ACCOUNT" Member="ACCOUNTs">
+    <Type Name="ACCOUNT">
+      <Column Name="ID_USERS" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="USERNAME" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PASS" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="EMAIL" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="ROLE" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Association Name="ACCOUNT_NGUOIDUNG" Member="NGUOIDUNGs" ThisKey="ID_USERS" OtherKey="ID_USERS" Type="NGUOIDUNG" />
+    </Type>
+  </Table>
+  <Table Name="dbo.BOOKING" Member="BOOKINGs">
+    <Type Name="BOOKING">
+      <Column Name="ID_BOOKING" Type="System.String" DbType="VarChar(255) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_NGDUNG" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ID_ROOMS" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_LOAIPHONG" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CHECK_IN_DATE" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="CHECK_OUT_DATE" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="TONGCONGGIA" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="MIEUTA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="TRANGTHAI" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+      <Association Name="BOOKING_DICHVU_BOOKING" Member="DICHVU_BOOKINGs" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="DICHVU_BOOKING" />
+      <Association Name="BOOKING_DONDAT" Member="DONDATs" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="DONDAT" />
+      <Association Name="BOOKING_HOADON" Member="HOADONs" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="HOADON" />
+      <Association Name="BOOKING_PAY" Member="PAYs" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="PAY" />
+      <Association Name="LOAIPHONG_BOOKING" Member="LOAIPHONG" ThisKey="ID_LOAIPHONG" OtherKey="ID_LOAIPHONG" Type="LOAIPHONG" IsForeignKey="true" />
+      <Association Name="NGUOIDUNG_BOOKING" Member="NGUOIDUNG" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="NGUOIDUNG" IsForeignKey="true" />
+      <Association Name="ROOM_BOOKING" Member="ROOM" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="ROOM" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DICHVU" Member="DICHVUs">
+    <Type Name="DICHVU">
+      <Column Name="ID_DICHVU" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TENDICHVU" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="GIA" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="MIEUTA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Association Name="DICHVU_CHITIETHOADON" Member="CHITIETHOADONs" ThisKey="ID_DICHVU" OtherKey="ID_DICHVU" Type="CHITIETHOADON" />
+      <Association Name="DICHVU_DICHVU_BOOKING" Member="DICHVU_BOOKINGs" ThisKey="ID_DICHVU" OtherKey="ID_DICHVU" Type="DICHVU_BOOKING" />
+      <Association Name="DICHVU_ROOM" Member="ROOMs" ThisKey="ID_DICHVU" OtherKey="ID_DICHVU" Type="ROOM" />
+    </Type>
+  </Table>
+  <Table Name="dbo.CHITIETHOADON" Member="CHITIETHOADONs">
+    <Type Name="CHITIETHOADON">
+      <Column Name="ID_CTHD" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="MAHD" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_ROOMS" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_DICHVU" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="SOLUONG" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="GIA" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TONGTIEN" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Association Name="DICHVU_CHITIETHOADON" Member="DICHVU" ThisKey="ID_DICHVU" OtherKey="ID_DICHVU" Type="DICHVU" IsForeignKey="true" />
+      <Association Name="HOADON_CHITIETHOADON" Member="HOADON" ThisKey="MAHD" OtherKey="MAHD" Type="HOADON" IsForeignKey="true" />
+      <Association Name="ROOM_CHITIETHOADON" Member="ROOM" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="ROOM" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DICHVU_BOOKING" Member="DICHVU_BOOKINGs">
+    <Type Name="DICHVU_BOOKING">
+      <Column Name="ID_DICHVU" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_BOOKING" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="SOLUONG" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="BOOKING_DICHVU_BOOKING" Member="BOOKING" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="BOOKING" IsForeignKey="true" />
+      <Association Name="DICHVU_DICHVU_BOOKING" Member="DICHVU" ThisKey="ID_DICHVU" OtherKey="ID_DICHVU" Type="DICHVU" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DONDAT" Member="DONDATs">
+    <Type Name="DONDAT">
+      <Column Name="ID_BOOKING" Type="System.String" DbType="VarChar(255) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="CHECK_IN_DATE" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="CHECK_OUT_DATE" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="ID_NGDUNG" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_LOAIPHONG" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_ROOMS" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="TONGCONGGIA" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Association Name="BOOKING_DONDAT" Member="BOOKING" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="BOOKING" IsForeignKey="true" />
+      <Association Name="LOAIPHONG_DONDAT" Member="LOAIPHONG" ThisKey="ID_LOAIPHONG" OtherKey="ID_LOAIPHONG" Type="LOAIPHONG" IsForeignKey="true" />
+      <Association Name="NGUOIDUNG_DONDAT" Member="NGUOIDUNG" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="NGUOIDUNG" IsForeignKey="true" />
+      <Association Name="ROOM_DONDAT" Member="ROOM" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="ROOM" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HINHANH_HOTEL" Member="HINHANH_HOTELs">
+    <Type Name="HINHANH_HOTEL">
+      <Column Name="ID_HINHANH_HOTEL" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="LINK" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Association Name="HOTEL_HINHANH_HOTEL" Member="HOTEL" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="HOTEL" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HINHANH_PHONG" Member="HINHANH_PHONGs">
+    <Type Name="HINHANH_PHONG">
+      <Column Name="ID_HINHANH_ROOMS" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ID_ROOMS" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="LINK" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Association Name="ROOM_HINHANH_PHONG" Member="ROOM" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="ROOM" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HOADON" Member="HOADONs">
+    <Type Name="HOADON">
+      <Column Name="MAHD" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_BOOKING" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="CHECK_IN_DATE" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="CHECK_OUT_DATE" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="TONGCONGGIA" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TRANGTHAI" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="HOADON_CHITIETHOADON" Member="CHITIETHOADONs" ThisKey="MAHD" OtherKey="MAHD" Type="CHITIETHOADON" />
+      <Association Name="BOOKING_HOADON" Member="BOOKING" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="BOOKING" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LOAIPHONG" Member="LOAIPHONGs">
+    <Type Name="LOAIPHONG">
+      <Column Name="ID_LOAIPHONG" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TEN_LOAIPHONG" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MIEUTA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Association Name="LOAIPHONG_BOOKING" Member="BOOKINGs" ThisKey="ID_LOAIPHONG" OtherKey="ID_LOAIPHONG" Type="BOOKING" />
+      <Association Name="LOAIPHONG_DONDAT" Member="DONDATs" ThisKey="ID_LOAIPHONG" OtherKey="ID_LOAIPHONG" Type="DONDAT" />
+      <Association Name="LOAIPHONG_ROOM" Member="ROOMs" ThisKey="ID_LOAIPHONG" OtherKey="ID_LOAIPHONG" Type="ROOM" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HOTEL" Member="HOTELs">
+    <Type Name="HOTEL">
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="NAME_HOTEL" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="ADDRESS" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="MATHANHPHO" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="XEPHANG" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CONTACT" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="MIEUTA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Association Name="HOTEL_BAIDANG" Member="BAIDANGs" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="BAIDANG" />
+      <Association Name="HOTEL_HINHANH_HOTEL" Member="HINHANH_HOTELs" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="HINHANH_HOTEL" />
+      <Association Name="HOTEL_NOIBAT" Member="NOIBATs" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="NOIBAT" />
+      <Association Name="HOTEL_PHANHOI" Member="PHANHOIs" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="PHANHOI" />
+      <Association Name="HOTEL_ROOM" Member="ROOMs" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="ROOM" />
+      <Association Name="THANHPHO_HOTEL" Member="THANHPHO" ThisKey="MATHANHPHO" OtherKey="MATHANHPHO" Type="THANHPHO" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.NOIBAT" Member="NOIBATs">
+    <Type Name="NOIBAT">
+      <Column Name="ID_NOIBAT" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Association Name="HOTEL_NOIBAT" Member="HOTEL" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="HOTEL" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.NGUOIDUNG" Member="NGUOIDUNGs">
+    <Type Name="NGUOIDUNG">
+      <Column Name="ID_NGDUNG" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ID_USERS" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HOTEN" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="EMAIL" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PHONE" Type="System.String" DbType="VarChar(12)" CanBeNull="true" />
+      <Column Name="DIACHI" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="BIRTHDAY" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Association Name="NGUOIDUNG_BAIDANG" Member="BAIDANGs" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="BAIDANG" />
+      <Association Name="NGUOIDUNG_BOOKING" Member="BOOKINGs" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="BOOKING" />
+      <Association Name="NGUOIDUNG_DONDAT" Member="DONDATs" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="DONDAT" />
+      <Association Name="NGUOIDUNG_PHANHOI" Member="PHANHOIs" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="PHANHOI" />
+      <Association Name="ACCOUNT_NGUOIDUNG" Member="ACCOUNT" ThisKey="ID_USERS" OtherKey="ID_USERS" Type="ACCOUNT" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PAY" Member="PAYs">
+    <Type Name="PAY">
+      <Column Name="ID_PAY" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_BOOKING" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PAY_DATE" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="PHUONGTHUC_PAY" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="TRANGTHAI" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Association Name="BOOKING_PAY" Member="BOOKING" ThisKey="ID_BOOKING" OtherKey="ID_BOOKING" Type="BOOKING" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PHANHOI" Member="PHANHOIs">
+    <Type Name="PHANHOI">
+      <Column Name="ID_PHANHOI" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_NGDUNG" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NOIDUNG" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="NGAYDANG" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Association Name="HOTEL_PHANHOI" Member="HOTEL" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="HOTEL" IsForeignKey="true" />
+      <Association Name="NGUOIDUNG_PHANHOI" Member="NGUOIDUNG" ThisKey="ID_NGDUNG" OtherKey="ID_NGDUNG" Type="NGUOIDUNG" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ROOMS" Member="ROOMs">
+    <Type Name="ROOM">
+      <Column Name="ID_ROOMS" Type="System.String" DbType="NVarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_HOTEL" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ID_LOAIPHONG" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="ID_DICHVU" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="CHECKIN" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="CHECKOUT" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="GIA" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="SOLUONGNGUOI" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MIEUTA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="TRANGTHAI" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Association Name="ROOM_BAIDANG" Member="BAIDANGs" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="BAIDANG" />
+      <Association Name="ROOM_BOOKING" Member="BOOKINGs" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="BOOKING" />
+      <Association Name="ROOM_CHITIETHOADON" Member="CHITIETHOADONs" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="CHITIETHOADON" />
+      <Association Name="ROOM_DONDAT" Member="DONDATs" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="DONDAT" />
+      <Association Name="ROOM_HINHANH_PHONG" Member="HINHANH_PHONGs" ThisKey="ID_ROOMS,ID_HOTEL" OtherKey="ID_ROOMS,ID_HOTEL" Type="HINHANH_PHONG" />
+      <Association Name="DICHVU_ROOM" Member="DICHVU" ThisKey="ID_DICHVU" OtherKey="ID_DICHVU" Type="DICHVU" IsForeignKey="true" />
+      <Association Name="HOTEL_ROOM" Member="HOTEL" ThisKey="ID_HOTEL" OtherKey="ID_HOTEL" Type="HOTEL" IsForeignKey="true" />
+      <Association Name="LOAIPHONG_ROOM" Member="LOAIPHONG" ThisKey="ID_LOAIPHONG" OtherKey="ID_LOAIPHONG" Type="LOAIPHONG" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.THANHPHO" Member="THANHPHOs">
+    <Type Name="THANHPHO">
+      <Column Name="MATHANHPHO" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TENTHANHPHO" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="THANHPHO_HOTEL" Member="HOTELs" ThisKey="MATHANHPHO" OtherKey="MATHANHPHO" Type="HOTEL" />
+    </Type>
+  </Table>
+</Database>

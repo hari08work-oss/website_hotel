@@ -1,0 +1,144 @@
+﻿@{
+    ViewBag.Title = "Đăng Ký Tài Khoản";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section styles {
+    <link rel="stylesheet" href="~/Content/css/cssheader.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+}
+
+<style>
+    .form-group {
+        position: relative;
+        margin-bottom: 1.5rem;
+    }
+
+    .form-control {
+        border: 2px solid #e9ecef;
+        border-radius: 8px;
+        padding: 0.75rem 2.5rem 0.75rem 3rem; /* Thêm không gian cho icon */
+        transition: all 0.3s ease;
+        width: 100%;
+    }
+
+        .form-control:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+        }
+
+    .input-icon {
+        position: absolute;
+        top: 50%;
+        left: 10px; /* Đưa icon vào trong text box */
+        transform: translateY(-50%);
+        color: #9ca3af;
+        z-index: 15;
+        font-size: 1.25rem;
+    }
+
+    .btn-register {
+        background: linear-gradient(135deg, #007bff, #0056b3);
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-weight: 600;
+        padding: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-register:hover {
+            background: linear-gradient(135deg, #0056b3, #004085);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+    .login-link {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+        .login-link:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+
+    .validation-message {
+        font-size: 0.875rem;
+        margin-top: 0.25rem;
+    }
+
+    @@media (max-width: 768px) {
+        .register-container {
+            margin: 1rem auto;
+        }
+    }
+</style>
+
+<div class="register-container">
+    <div class="register-card">
+        <div class="register-header">
+            <h2 class="register-title">
+                <i class="fas fa-user-plus mr-2"></i>
+                Đăng Ký Tài Khoản
+            </h2>
+        </div>
+
+        <div class="card-body p-4">
+            @using (Html.BeginForm("Register", "DangNhap", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken() <!-- To prevent CSRF attacks -->
+                @Html.ValidationSummary(true, " Lỗi ", new { @class = "alert alert-danger" })
+
+                <!-- Tên đăng nhập -->
+                <div class="form-group">
+                    <i class="fas fa-user input-icon"></i>
+                    @Html.TextBox("username", null, new { @class = "form-control", placeholder = "Tên đăng nhập", required = "required" })
+                    @Html.ValidationMessage("username", "", new { @class = "text-danger validation-message" })
+                </div>
+
+                <!-- Mật khẩu -->
+                <div class="form-group">
+                    <i class="fas fa-lock input-icon"></i>
+                    @Html.Password("password", null, new { @class = "form-control", placeholder = "Mật khẩu", required = "required" })
+                    @Html.ValidationMessage("password", "", new { @class = "text-danger validation-message" })
+                </div>
+
+                <!-- Nhập lại mật khẩu -->
+                <div class="form-group">
+                    <i class="fas fa-lock input-icon"></i>
+                    @Html.Password("retypePassword", null, new { @class = "form-control", placeholder = "Nhập lại mật khẩu", required = "required" })
+                    @Html.ValidationMessage("retypePassword", "", new { @class = "text-danger validation-message" })
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <i class="fas fa-envelope input-icon"></i>
+                    @Html.TextBox("email", null, new { @class = "form-control", placeholder = "Email", type = "email", required = "required" })
+                    @Html.ValidationMessage("email", "", new { @class = "text-danger validation-message" })
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-register">
+                        <i class="fas fa-user-plus mr-2"></i>
+                        Đăng Ký
+                    </button>
+                </div>
+            }
+
+            <div class="text-center mt-4">
+                <p class="mb-0">
+                    Đã có tài khoản?
+                    <a href="@Url.Action("DangNhap", "DangNhap")" class="login-link">
+                        <i class="fas fa-sign-in-alt mr-1"></i>
+                        Đăng nhập ngay
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

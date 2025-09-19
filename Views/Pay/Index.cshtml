@@ -1,0 +1,202 @@
+﻿@model DA_LTW_DATPHONGKHACHSAN.Models.HotelDetailsViewModel
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section styles {
+    <link rel="stylesheet" href="~/Content/css/cssheader.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+}
+
+<div class="container my-5">
+
+    <!-- Hotel Info Section -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-body">
+            <h1 class="card-title hotel-name">@Model.NAME_HOTEL</h1>
+            <div class="hotel-rating mb-3">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star-half-alt text-warning"></i>
+            </div>
+            <p class="card-text description">@Model.MIEUTA</p>
+            <div class="price-tag">
+                <h3 class="text-primary">Giá từ: <span class="badge bg-primary">@Model.GIA_TU.ToString("N0") VND</span></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Gallery Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0"><i class="fas fa-images me-2"></i>Hình ảnh khách sạn</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        @if (Model.ImageLinks != null && Model.ImageLinks.Any())
+                        {
+                            foreach (var image in Model.ImageLinks)
+                            {
+                                <div class="col-md-4 col-sm-6">
+                                    <div class="image-card">
+                                        <img src="@Url.Content(image)" class="img-fluid rounded" alt="Hotel Image">
+                                    </div>
+                                </div>
+                            }
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Room Images Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-header bg-success text-white">
+                    <h3 class="mb-0"><i class="fas fa-door-open me-2"></i>Hình ảnh phòng</h3>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        @if (Model.RoomImageLinks != null && Model.RoomImageLinks.Any())
+                        {
+                            foreach (var image in Model.RoomImageLinks)
+                            {
+                                <div class="col-md-4 col-sm-6">
+                                    <div class="image-card">
+                                        <img src="@Url.Content(image)" class="img-fluid rounded" alt="Room Image">
+                                    </div>
+                                </div>
+                            }
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Related Hotels Section -->
+    <div class="card mb-4 shadow-sm">
+        <div class="card-header bg-info text-white">
+            <h3 class="mb-0"><i class="fas fa-hotel me-2"></i>Khách sạn cùng thành phố</h3>
+        </div>
+        <div class="card-body">
+            <div class="row g-4">
+                @if (Model.RelatedHotels != null && Model.RelatedHotels.Any())
+                {
+                    foreach (var hotel in Model.RelatedHotels)
+                    {
+                        <div class="col-md-4 col-sm-6">
+                            <div class="card h-100 hotel-card">
+                                <img src="@Url.Content(hotel.ImageLink)" class="card-img-top" alt="@hotel.NAME_HOTEL">
+                                <div class="card-body">
+                                    <h5 class="card-title">@hotel.NAME_HOTEL</h5>
+                                    <p class="card-text">Giá từ: @hotel.RoomPrice.ToString("N0") VND</p>
+                                    <a href="@Url.Action("Details", "Hotel", new { id = hotel.ID_HOTEL })"
+                                       class="btn btn-outline-primary w-100">Xem chi tiết</a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="d-flex justify-content-between">
+        <a href="@Url.Action("Index", "User")" class="btn btn-outline-secondary btn-lg">
+            <i class="fas fa-arrow-left me-2"></i>Quay lại
+        </a>
+        <a href="@Url.Action("Index", "Pay", new { id = Model.ID_HOTEL })"
+           class="btn btn-primary btn-lg">
+            <i class="fas fa-calendar-check me-2"></i>Đặt Phòng
+        </a>
+    </div>
+</div>
+
+<style>
+    .hotel-name {
+        color: #2c3e50;
+        font-weight: 700;
+    }
+
+    .description {
+        font-size: 1.1rem;
+        color: #666;
+        line-height: 1.6;
+    }
+
+    .image-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+    .hotel-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .hotel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .hotel-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+    .price-tag {
+        background: #f8f9fa;
+        padding: 10px;
+        border-radius: 8px;
+        display: inline-block;
+    }
+
+    .btn {
+        transition: all 0.3s ease;
+    }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+    .card {
+        border: none;
+        border-radius: 10px;
+    }
+
+    .card-header {
+        border-radius: 10px 10px 0 0 !important;
+    }
+
+    @@media (max-width: 768px) {
+        .hotel-name {
+            font-size: 1.8rem;
+        }
+
+        .image-card img {
+            height: 150px;
+        }
+    }
+</style>
+
